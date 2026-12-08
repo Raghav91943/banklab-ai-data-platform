@@ -1,0 +1,42 @@
+version: '1.0'
+products:
+  - product_id: DP-CIB-CREDIT-RISK-001
+    name: CIB Credit Exposure
+    domain: Corporate & Investment Banking
+    description: Governed synthetic wholesale lending and corporate-group credit exposure
+    tags: [credit, lending, loan, loans, facility, borrower, exposure, commitment, committed,
+           credit_limit, limit, drawn, utilised, utilized, subsidiaries, subsidiary,
+           group, portfolio, counterparty, corporate, risk]
+    owner: Credit Risk Portfolio Governance (synthetic POC label)
+    classification: Restricted (synthetic POC)
+    trust: POC_SOURCE_DECLARED_NOT_EXTERNALLY_CERTIFIED
+    sources:
+      financial_facts: PostgreSQL silver.fact_loan_facility
+      parent_relationships: PostgreSQL silver.dim_counterparty.is_subsidiary_of
+      semantic_reference: Fluree bank/fibo
+    supported_measures:
+      - committed_exposure
+      - funded_exposure
+      - undrawn_commitment
+      - weighted_average_margin
+    operations:
+      - operation: lookup_entity
+        description: Search legal entity names and return party IDs
+        parameters: [name_fragment]
+        requires: []
+      - operation: resolve_group
+        description: Discover parent and subsidiary IDs with PostgreSQL evidence
+        parameters: [root_party_id]
+        requires: [relationships]
+      - operation: calculate_measure
+        description: Execute approved measure for selected entity IDs and snapshot
+        parameters: [metric_name, entity_ids, group_by, as_of_date]
+        requires: [measures]
+      - operation: raw_facility_summary
+        description: Show unconverted borrower and currency subtotals
+        parameters: [entity_ids]
+        requires: []
+      - operation: validate_fibo_mapping
+        description: Verify an existing metadata mapping in Fluree FIBO ledger
+        parameters: [search_term]
+        requires: [metadata, fibo]

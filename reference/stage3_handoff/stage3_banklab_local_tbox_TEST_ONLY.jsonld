@@ -1,0 +1,231 @@
+{
+  "@context": {
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "https://banklab.example/ontology/credit/GoldReportingRecord",
+      "@type": "owl:Class",
+      "rdfs:label": "GoldReportingRecord",
+      "rdfs:comment": "Generic superclass for a governed Gold reporting record; NOT a credit facility business entity."
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot",
+      "@type": "owl:Class",
+      "rdfs:label": "CreditFacilityExposureSnapshot",
+      "rdfs:comment": "One Gold row for a facility at one batch and reporting date. Not itself a FIBO CreditFacility.",
+      "rdfs:subClassOf": {
+        "@id": "https://banklab.example/ontology/credit/GoldReportingRecord"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/ExposureByCurrencyAggregate",
+      "@type": "owl:Class",
+      "rdfs:label": "ExposureByCurrencyAggregate",
+      "rdfs:comment": "One Gold aggregate row grouped by batch, reporting date and original facility currency.",
+      "rdfs:subClassOf": {
+        "@id": "https://banklab.example/ontology/credit/GoldReportingRecord"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/CounterpartyReference",
+      "@type": "owl:Class",
+      "rdfs:label": "CounterpartyReference",
+      "rdfs:comment": "Identifier-resolved counterparty node for a future controlled ABox; not an available published Gold counterparty dataset."
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasFacilityIdentifier",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "hasFacilityIdentifier",
+      "rdfs:comment": "Links Gold facility snapshot to internal facility ID string; not a facility RDF entity.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:range": {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasBorrowerIndustrySector",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "hasBorrowerIndustrySector",
+      "rdfs:comment": "Snapshot copy of source industry sector; schema/code authority unresolved.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:range": {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasObservedParentPartyIdentifier",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "hasObservedParentPartyIdentifier",
+      "rdfs:comment": "Observed parent identifier string; nullable, not verified ownership.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:range": {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasContractualCommitmentAmount",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "hasContractualCommitmentAmount",
+      "rdfs:comment": "Commitment in original contractual currency.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:range": {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasDrawnPrincipalAmount",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "hasDrawnPrincipalAmount",
+      "rdfs:comment": "Drawn principal in original currency.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:range": {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasUndrawnCommitmentAmount",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "hasUndrawnCommitmentAmount",
+      "rdfs:comment": "Undrawn commitment in original currency.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:range": {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasContractualMarginBasisPoints",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "hasContractualMarginBasisPoints",
+      "rdfs:comment": "Spread in basis points; FIBO rate semantics should not be asserted due different unit and role.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:range": {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasTranslatedCommitmentGBP",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "hasTranslatedCommitmentGBP",
+      "rdfs:comment": "Currency-converted commitment in GBP; rounded to two decimal places.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:range": {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasTranslatedDrawnPrincipalGBP",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "hasTranslatedDrawnPrincipalGBP",
+      "rdfs:comment": "Currency-converted drawn principal in GBP; rounded two decimals.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:range": {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasAggregatedOriginalCurrencyCommitment",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "hasAggregatedOriginalCurrencyCommitment",
+      "rdfs:comment": "Sum of original-currency commitments; aggregation restricted to single currency.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/ExposureByCurrencyAggregate"
+      },
+      "rdfs:range": {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasAggregatedCommitmentGBP",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "hasAggregatedCommitmentGBP",
+      "rdfs:comment": "Sum of GBP commitment amounts by source currency, date and batch.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/ExposureByCurrencyAggregate"
+      },
+      "rdfs:range": {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasBorrowerCounterparty",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "hasBorrowerCounterparty",
+      "rdfs:comment": "Resolves borrower ID to a counterparty node; requires governed identifier and approval. Not equated to FIBO hasBorrower.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:range": {
+        "@id": "https://banklab.example/ontology/credit/CounterpartyReference"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasObservedParentCounterparty",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "hasObservedParentCounterparty",
+      "rdfs:comment": "Observed parent edge only; not transitive, inverse-functional, legal-control or certified-ownership relation.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CounterpartyReference"
+      },
+      "rdfs:range": {
+        "@id": "https://banklab.example/ontology/credit/CounterpartyReference"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/usesSnapshotFXQuote",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "usesSnapshotFXQuote",
+      "rdfs:comment": "Connects snapshot to a validated FX quote node, so FIBO hasRateValue is asserted on the quote node.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:range": {
+        "@id": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/ExchangeRate"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasBorrowerPartyIdentifier",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "hasBorrowerPartyIdentifier",
+      "rdfs:comment": "Literal borrower party ID on facility snapshot; no FIBO BorrowerIdentifier rdf:type implied.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:range": {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasOriginalCurrencyCode",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "hasOriginalCurrencyCode",
+      "rdfs:comment": "Original contractual / grouped facility currency code; reusable across both Gold record types.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/GoldReportingRecord"
+      },
+      "rdfs:range": {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    }
+  ]
+}

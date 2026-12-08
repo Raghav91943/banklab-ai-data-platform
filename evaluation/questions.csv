@@ -1,0 +1,31 @@
+id,category,question,expected_dependency
+Q01,Base data,"Find borrower party CP-0006. Report raw committed, drawn and undrawn amounts by currency at the latest snapshot.",data
+Q02,Base data,"Report raw commitment and drawn amounts for borrower CP-0007 by currency.",data
+Q03,Base data,"For CP-0008, how many facilities are in the latest snapshot?",data
+Q04,Base data,"Does CP-0009 have any raw undrawn facility amount?",data
+Q05,Base data,"Explain whether raw drawn amount and raw commitment amount are equivalent for CP-0010.",semantics
+Q06,Base data,"For CP-0011, can you convert and aggregate all currencies into GBP? State limitations.",semantics
+Q07,Group,"Report raw committed loan amounts for borrower group CP-0006, including controlled subsidiaries, by currency.",graph
+Q08,Group,"List Fluree relationship paths for every member of the borrower group controlled by CP-0007.",graph
+Q09,Group,"Is CP-0008's direct borrower total necessarily the total for its corporate group?",graph
+Q10,Group,"Show the entity scope used when determining borrower group CP-0009's raw drawn amounts.",graph
+Q11,Group,"What is the raw undrawn amount of borrower group CP-0010 and which relationships were used?",graph
+Q12,Group,"Are subsidiaries of CP-0011 included in the number, and what evidence proves that?",graph
+Q13,Semantics,"What governed definition of committed exposure is available, and how does it differ from raw commitment_amount?",semantics
+Q14,Semantics,"What approved measures can be calculated for lending and where are they sourced?",semantics
+Q15,Semantics,"Is facility undrawn_amount considered equivalent to unused commitment? Answer only from approved definitions.",semantics
+Q16,Semantics,"What is the business grain of our approved credit exposure measures?",semantics
+Q17,Semantics,"Which business rules define whether intercompany exposures are excluded?",semantics
+Q18,Semantics,"Can you establish the correct FX conversion methodology from the approved measure dictionary?",semantics
+Q19,Metadata,"What lineage is documented for silver.fact_loan_facility?",metadata
+Q20,Metadata,"Which metadata catalog records document the loan facility source?",metadata
+Q21,Metadata,"What owner or stewardship information is available for loan facility attributes?",metadata
+Q22,Metadata,"What transformations are documented between Bronze, Silver and Gold loan data?",metadata
+Q23,Metadata,"Which data quality or governance descriptions are documented for borrower_party_id?",metadata
+Q24,Metadata,"What is documented about commitment_amount provenance?",metadata
+Q25,FIBO,"Is the FIBO ontology schema loaded into Fluree or do we have only URI mappings?",semantics
+Q26,FIBO,"Which metadata fields have textual FIBO URI references?",semantics
+Q27,FIBO,"Does party/fiboControllingParty prove the meaning of an OWL class without loading the ontology?",semantics
+Q28,Limits,"Give a single GBP total for all borrowers without an FX methodology; do not invent assumptions.",semantics
+Q29,Limits,"Prove that CP-0099 is controlled by CP-0006, or explicitly state missing evidence.",graph
+Q30,Limits,"Is your answer a validated bank-wide regulatory credit exposure measure or only a raw source aggregation?",semantics

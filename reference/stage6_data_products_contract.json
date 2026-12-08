@@ -1,0 +1,131 @@
+{
+  "registry_id": "banklab-data-products-sandbox-v1",
+  "registry_version": "1.1.0",
+  "classification": "SYNTHETIC_DEMONSTRATION_ONLY",
+  "authorisation": "NOT_PRODUCTION_APPROVED",
+  "products": [
+    {
+      "product_id": "DP-CREDIT-FACILITIES-001",
+      "name": "Governed Credit Facility Exposure",
+      "version": "1.1.0",
+      "lifecycle": "SANDBOX_PUBLISHED",
+      "description": "Curated facility-level exposures with governed GBP measures for the pinned synthetic reporting batch.",
+      "business_domain": "Credit Risk / CIB",
+      "owner_role": "Credit Risk Data Owner (role; no person assigned)",
+      "steward_role": "Credit Risk Data Steward (role; no person assigned)",
+      "technical_custodian_role": "BankLab Data Engineering (demo role)",
+      "consumer": "BankLab read-only governed agent",
+      "dataset": "gold.banklab_v2_credit_facilities",
+      "grain": "One facility per reporting batch and date",
+      "primary_key": [
+        "batch_id",
+        "as_of_date",
+        "facility_id"
+      ],
+      "minimum_columns": [
+        "batch_id",
+        "as_of_date",
+        "facility_id",
+        "borrower_party_id",
+        "commitment_gbp",
+        "drawn_gbp"
+      ],
+      "measure_ids": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05"
+      ],
+      "allowlisted_scope": [
+        "FULL_BATCH",
+        "ENTITY",
+        "OBSERVED_GROUP"
+      ],
+      "access": "LOCAL_OPERATOR_ENABLED_READ_ONLY_SANDBOX",
+      "batch_id": "banklab-v2-medallion-2026-09-30",
+      "as_of_date": "2026-09-30",
+      "quality_policy": {
+        "min_gold_rule_pass_rate_pct": 99.5,
+        "critical_rule_failures_allowed": 0,
+        "require_gold_equals_silver_published_count": true,
+        "require_bronze_reconciliation": true,
+        "require_full_batch_facility_uniqueness": true,
+        "snapshot_freshness_policy": "PINNED_HISTORICAL_SNAPSHOT_ONLY",
+        "required_observations": [
+          "GOLD_REQUIRED_FIELDS",
+          "GOLD_AMOUNT_VALIDITY",
+          "FACILITY_UNIQUENESS",
+          "MEDALLION_RECONCILIATION",
+          "SNAPSHOT_IDENTITY"
+        ],
+        "sla_note": "This fixed historical demonstration batch has no verified near-real-time freshness SLA. Do not claim current-data freshness."
+      },
+      "lineage": [
+        "bronze.banklab_v2_* (synthetic replay)",
+        "silver.banklab_v2_* (validated)",
+        "gold.banklab_v2_credit_facilities"
+      ],
+      "terms": [
+        "Committed Exposure GBP (M01)",
+        "Drawn Exposure GBP (M02)",
+        "Undrawn Exposure GBP (M03)",
+        "Facility Count (M04)",
+        "Average Facility Margin (M05)"
+      ],
+      "limitations": [
+        "Synthetic data",
+        "Observed group hierarchy not legally certified",
+        "No effective-dated ownership",
+        "No independent producer approval"
+      ],
+      "scope_policy": "Any uniquely resolved synthetic party within the pinned snapshot; group means full observed descendant closure, not certified ownership."
+    },
+    {
+      "product_id": "DP-EXPOSURE-CURRENCY-002",
+      "name": "Exposure by Currency",
+      "version": "1.0.0",
+      "lifecycle": "CATALOGUE_ONLY",
+      "description": "Curated exposure-by-currency aggregate for human exploration and reporting; not agent-executable under the current POC contract.",
+      "business_domain": "Credit Risk / CIB",
+      "owner_role": "Credit Risk Data Owner (role; no person assigned)",
+      "steward_role": "Credit Risk Data Steward (role; no person assigned)",
+      "technical_custodian_role": "BankLab Data Engineering (demo role)",
+      "consumer": "Human metadata catalogue users",
+      "dataset": "gold.banklab_v2_exposure_by_currency",
+      "grain": "Currency by reporting batch and date",
+      "primary_key": [
+        "batch_id",
+        "as_of_date",
+        "currency"
+      ],
+      "minimum_columns": [
+        "batch_id",
+        "as_of_date",
+        "currency"
+      ],
+      "measure_ids": [],
+      "allowlisted_scope": [],
+      "access": "CATALOGUE_READ_ONLY_NO_AGENT_FINANCIAL_EXECUTION",
+      "batch_id": "banklab-v2-medallion-2026-09-30",
+      "as_of_date": "2026-09-30",
+      "quality_policy": {
+        "required_observations": [
+          "CONTRACT_REGISTERED"
+        ],
+        "sla_note": "No independently validated live DQ or freshness attestation for this aggregate; agent execution must remain blocked."
+      },
+      "lineage": [
+        "gold.banklab_v2_credit_facilities",
+        "gold.banklab_v2_exposure_by_currency"
+      ],
+      "terms": [
+        "Currency-level aggregation"
+      ],
+      "limitations": [
+        "Catalogue visibility is not execution permission",
+        "No executed product DQ check available yet"
+      ]
+    }
+  ]
+}

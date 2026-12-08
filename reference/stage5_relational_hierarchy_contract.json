@@ -1,0 +1,12 @@
+{
+  "status": "POC_DECLARED_UNCERTIFIED",
+  "schema": "silver",
+  "table": "dim_counterparty",
+  "child_key": "party_id",
+  "parent_key": "is_subsidiary_of",
+  "target_key": "party_id",
+  "display_key": "legal_name",
+  "gold_dataset": "gold.banklab_v2_credit_facilities",
+  "gold_borrower_key": "borrower_party_id",
+  "description": "Synthetic Silver counterparty hierarchy; is_subsidiary_of is a reference to party_id within the same table. Gold borrower_party_id references that party ID. This is a POC relationship descriptor, not effective-dated or a certified legal ownership contract."
+}

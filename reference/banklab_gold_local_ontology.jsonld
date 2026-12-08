@@ -1,0 +1,298 @@
+{
+  "@context": {
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "https://banklab.example/ontology/",
+      "@type": "owl:Ontology",
+      "owl:versionInfo": "0.3.4-draft",
+      "rdfs:label": "BankLab Gold local semantic extension",
+      "rdfs:comment": "Synthetic, draft concepts for BankLab Gold data; not asserted equivalent to FIBO."
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot",
+      "@type": "owl:Class",
+      "rdfs:label": "Credit facility exposure snapshot",
+      "rdfs:comment": "Synthetic Gold record describing one credit facility and its observed exposure at a reporting snapshot.",
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/ExposureByCurrencyAggregate",
+      "@type": "owl:Class",
+      "rdfs:label": "Exposure by currency aggregate",
+      "rdfs:comment": "Synthetic Gold aggregate of facility commitments at reporting date, demo batch and original currency grain.",
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/core/hasFacilityDemoBatchIdentifier",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Demo batch reference",
+      "rdfs:comment": "Identifies the isolated synthetic demonstration batch.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/core/hasFacilityProvenanceRecordIdentifier",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Source record reference",
+      "rdfs:comment": "Key linking a Gold facility to its Bronze and Silver record.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasFacilityIdentifier",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Facility identifier",
+      "rdfs:comment": "Identifier of the credit facility within a reporting snapshot.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasBorrowerPartyIdentifier",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Borrower party identifier",
+      "rdfs:comment": "Identifier of the counterparty recorded as borrower for this facility.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasBorrowerLegalName",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Borrower legal name",
+      "rdfs:comment": "Legal name of the counterparty recorded as borrower.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasBorrowerIndustrySector",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Borrower industry sector",
+      "rdfs:comment": "Industry classification of the borrower.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasObservedParentPartyIdentifier",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Observed parent party identifier",
+      "rdfs:comment": "Counterparty parent link observed in source records; not certified ultimate group ownership.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasFacilityReportingDate",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Snapshot date",
+      "rdfs:comment": "Date at which lending exposure and FX rate are observed.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasFacilityCurrencyCode",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Facility currency",
+      "rdfs:comment": "ISO-style currency code in which contractual amounts are recorded.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasContractualCommitmentAmount",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Facility committed amount",
+      "rdfs:comment": "Contractual commitment recorded for a facility in its original currency; subject to approved measure scope rules.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasDrawnPrincipalAmount",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Facility drawn amount",
+      "rdfs:comment": "Drawn principal balance for a facility in its original currency at the snapshot.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasUndrawnFacilityAmount",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Undrawn facility amount",
+      "rdfs:comment": "Amount not drawn under the facility in its original currency at the snapshot.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasContractualMarginBasisPoints",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Contractual margin",
+      "rdfs:comment": "Lending margin expressed in basis points.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasSnapshotFxRateToGBP",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "FX conversion rate to GBP",
+      "rdfs:comment": "Approved snapshot conversion rate into GBP (GBP = 1).",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasTranslatedCommitmentGBP",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "GBP translated commitment",
+      "rdfs:comment": "Facility commitment converted to GBP using the snapshot rate.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasTranslatedDrawnPrincipalGBP",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "GBP translated drawn amount",
+      "rdfs:comment": "Facility drawn amount converted to GBP using the snapshot rate.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/core/hasCurrencySummaryDemoBatchIdentifier",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Demo batch reference",
+      "rdfs:comment": "The synthetic demonstration batch.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/ExposureByCurrencyAggregate"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasCurrencySummaryReportingDate",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Snapshot date",
+      "rdfs:comment": "Exposure reporting date.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/ExposureByCurrencyAggregate"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasSummaryOriginalCurrencyCode",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Facility currency",
+      "rdfs:comment": "Original contractual currency of grouped facilities.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/ExposureByCurrencyAggregate"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasFacilityCount",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Facility count",
+      "rdfs:comment": "Number of detailed Gold facilities in the grouping.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/ExposureByCurrencyAggregate"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasAggregatedCommitmentInOriginalCurrency",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Original currency commitment",
+      "rdfs:comment": "Sum of commitments within a single original currency; not additive across currencies.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/ExposureByCurrencyAggregate"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/credit/hasAggregatedCommitmentGBP",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Total GBP commitment",
+      "rdfs:comment": "Aggregate of facility commitment values translated into GBP.",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/credit/ExposureByCurrencyAggregate"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://banklab.example/ontology"
+      }
+    }
+  ]
+}

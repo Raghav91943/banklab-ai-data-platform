@@ -1,0 +1,69 @@
+# Initial business-description drafts for the Stage 1 Gold objects.
+# Technical column names and types ALWAYS come from live PostgreSQL introspection.
+# These annotations are illustrative pending steward review; no auto-approval.
+gold_assets:
+  gold.banklab_v2_credit_facilities:
+    business_name: Credit Facilities — Detailed Gold
+    business_definition: Business-ready lending facilities with borrower labels and GBP converted amounts.
+    business_grain: One facility per reporting snapshot and demonstration batch.
+    proposed_owner: Credit Risk (proposed; unconfirmed)
+    data_classification: SYNTHETIC_DEMO
+    lineage_note: Derived from silver.banklab_v2_facility_validated, silver.dim_counterparty, and silver.ref_fx_rates; Stage 1 read-only Gold view.
+    fields:
+      batch_id: {business_name: Demo batch reference, business_definition: Identifies the isolated synthetic demonstration batch., semantic_role: demo_batch, key_role: BATCH_KEY}
+      source_record_id: {business_name: Source record reference, business_definition: Key linking a Gold facility to its Bronze and Silver record., semantic_role: provenance_record, key_role: PROVENANCE_KEY, lineage_note: silver.banklab_v2_facility_validated.source_record_id}
+      facility_id: {business_name: Facility identifier, business_definition: Identifier of the credit facility within a reporting snapshot., semantic_role: credit_facility_identifier, key_role: BUSINESS_KEY, dq_rule_refs: 'DQ02,DQ03'}
+      borrower_party_id: {business_name: Borrower party identifier, business_definition: Identifier of the counterparty recorded as borrower for this facility., semantic_role: borrower_party_identifier, key_role: EXTERNAL_REFERENCE, dq_rule_refs: DQ04}
+      borrower_name: {business_name: Borrower legal name, business_definition: Legal name of the counterparty recorded as borrower., semantic_role: legal_entity_name, lineage_note: silver.dim_counterparty.legal_name}
+      borrower_sector: {business_name: Borrower industry sector, business_definition: Industry classification of the borrower., semantic_role: industry_sector, lineage_note: silver.dim_counterparty.industry_sector}
+      observed_parent_party_id: {business_name: Observed parent party identifier, business_definition: Counterparty parent link observed in source records; not certified ultimate group ownership., semantic_role: observed_parent_party_identifier, key_role: EXTERNAL_REFERENCE, lineage_note: silver.dim_counterparty.is_subsidiary_of}
+      as_of_date: {business_name: Snapshot date, business_definition: Date at which lending exposure and FX rate are observed., semantic_role: reporting_snapshot_date, key_role: SNAPSHOT_KEY}
+      currency: {business_name: Facility currency, business_definition: ISO-style currency code in which contractual amounts are recorded., semantic_role: transaction_currency, dq_rule_refs: 'DQ01,DQ06'}
+      commitment_amount: {business_name: Facility committed amount, business_definition: Contractual commitment recorded for a facility in its original currency; subject to approved measure scope rules., semantic_role: contractual_commitment, dq_rule_refs: DQ05}
+      drawn_amount: {business_name: Facility drawn amount, business_definition: Drawn principal balance for a facility in its original currency at the snapshot., semantic_role: drawn_principal, dq_rule_refs: DQ05}
+      undrawn_amount: {business_name: Undrawn facility amount, business_definition: Amount not drawn under the facility in its original currency at the snapshot., semantic_role: undrawn_commitment, dq_rule_refs: DQ05}
+      margin_bps: {business_name: Contractual margin, business_definition: Lending margin expressed in basis points., semantic_role: lending_margin_bps}
+      rate_to_gbp: {business_name: FX conversion rate to GBP, business_definition: Approved snapshot conversion rate into GBP (GBP = 1)., semantic_role: snapshot_fx_to_gbp, dq_rule_refs: DQ06, lineage_note: silver.ref_fx_rates.rate_to_gbp}
+      commitment_gbp: {business_name: GBP translated commitment, business_definition: Facility commitment converted to GBP using the snapshot rate., semantic_role: contractual_commitment_gbp, lineage_note: 'Gold view: commitment_amount × rate_to_gbp; rounded 2 dp'}
+      drawn_gbp: {business_name: GBP translated drawn amount, business_definition: Facility drawn amount converted to GBP using the snapshot rate., semantic_role: drawn_principal_gbp, lineage_note: 'Gold view: drawn_amount × rate_to_gbp; rounded 2 dp'}
+  gold.banklab_v2_exposure_by_currency:
+    business_name: Exposure by Currency — Gold Summary
+    business_definition: Aggregated facility commitments by snapshot, batch and original currency.
+    business_grain: One reporting date, batch and facility currency.
+    proposed_owner: Credit Risk (proposed; unconfirmed)
+    data_classification: SYNTHETIC_DEMO
+    lineage_note: SQL aggregation of gold.banklab_v2_credit_facilities; source records remain discoverable in detailed Gold view.
+    fields:
+      batch_id: {business_name: Demo batch reference, business_definition: The synthetic demonstration batch., semantic_role: demo_batch, key_role: BATCH_KEY}
+      as_of_date: {business_name: Snapshot date, business_definition: Exposure reporting date., semantic_role: reporting_snapshot_date, key_role: SNAPSHOT_KEY}
+      currency: {business_name: Facility currency, business_definition: Original contractual currency of grouped facilities., semantic_role: transaction_currency, key_role: GROUPING_KEY}
+      facility_count: {business_name: Facility count, business_definition: Number of detailed Gold facilities in the grouping., semantic_role: facility_count}
+      original_currency_commitment: {business_name: Original currency commitment, business_definition: Sum of commitments within a single original currency; not additive across currencies., semantic_role: commitment_in_original_currency}
+      total_commitment_gbp: {business_name: Total GBP commitment, business_definition: Aggregate of facility commitment values translated into GBP., semantic_role: contractual_commitment_gbp}
+fibo_proposals:
+  # Only IRI candidate, not an assertion of semantic equivalence or Fluree verification.
+  # A physical numeric field is not itself an OWL property.
+  - asset: gold.banklab_v2_credit_facilities
+    field: commitment_amount
+    mapping_scope: FIELD
+    concept_role: amount_value_context
+    fibo_element_type: OBJECT_PROPERTY
+    target_iri: https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasMonetaryAmount
+    mapping_relation: RELATED
+    rationale: Related monetary-amount property; NOT evidence that commitment_amount directly implements hasMonetaryAmount or an approved FIBO credit limit mapping.
+  - asset: gold.banklab_v2_credit_facilities
+    field: drawn_amount
+    mapping_scope: FIELD
+    concept_role: amount_value_context
+    fibo_element_type: OBJECT_PROPERTY
+    target_iri: https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasMonetaryAmount
+    mapping_relation: RELATED
+    rationale: Proposed contextual alignment to FIBO monetary-amount vocabulary, pending semantic review. Not an exact field/property equivalence.
+  - asset: gold.banklab_v2_credit_facilities
+    field: borrower_party_id
+    mapping_scope: FIELD
+    concept_role: borrower_relationship_object_identifier
+    fibo_element_type: OBJECT_PROPERTY
+    target_iri: https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/hasBorrower
+    mapping_relation: RELATED
+    rationale: Identifier of the party occupying the borrower role; not an exact equivalence between a string column and the FIBO hasBorrower object property. IRI may not be present in the selected Fluree slice.

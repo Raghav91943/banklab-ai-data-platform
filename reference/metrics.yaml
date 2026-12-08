@@ -1,0 +1,59 @@
+# Historical illustrative metric registry; certification and system-of-record labels
+# describe simulated examples, not endorsements or actual bank systems.
+version: "2.0"
+governance_standard: "BCBS 239 / EBA Pillar 3"
+base_currency: "GBP"
+certified_by: "BankLab simulated governance committee"
+
+metrics:
+  funded_exposure:
+    business_name: "Funded Loan Exposure (Principal Balance)"
+    fibo_alignment: "fibo-loan-ln:PrincipalBalance"
+    description: "Total drawn balance across wholesale credit facilities converted to GBP closing spot."
+    aggregation_sql: "ROUND(SUM(f.drawn_amount * COALESCE(fx.rate_to_gbp, 1.0))::numeric, 2)"
+    allowed_groupings:
+      - "borrower"
+      - "currency"
+      - "sector"
+      - "all"
+    regulatory_framework: "BCBS 239 Risk Data Aggregation"
+    system_of_record: "Core Subledger / Loan IQ"
+
+  committed_exposure:
+    business_name: "Total Committed Facility Limit"
+    fibo_alignment: "fibo-loan-ln:CommittedAmount"
+    description: "Total contractual commitment across facilities converted to GBP closing spot."
+    aggregation_sql: "ROUND(SUM(f.commitment_amount * COALESCE(fx.rate_to_gbp, 1.0))::numeric, 2)"
+    allowed_groupings:
+      - "borrower"
+      - "currency"
+      - "sector"
+      - "all"
+    regulatory_framework: "BCBS 239 Risk Data Aggregation"
+    system_of_record: "Core Subledger / Loan IQ"
+
+  undrawn_commitment:
+    business_name: "Undrawn Facility Headroom"
+    fibo_alignment: "fibo-loan-ln:AvailableCommitment"
+    description: "Contractual headroom (commitment minus drawn principal) converted to GBP spot."
+    aggregation_sql: "ROUND(SUM((f.commitment_amount - f.drawn_amount) * COALESCE(fx.rate_to_gbp, 1.0))::numeric, 2)"
+    allowed_groupings:
+      - "borrower"
+      - "currency"
+      - "sector"
+      - "all"
+    regulatory_framework: "Basel III Leverage Ratio"
+    system_of_record: "Credit Risk Calculation Engine"
+
+  weighted_average_margin:
+    business_name: "Exposure-Weighted Margin (BPS)"
+    fibo_alignment: "fibo-loan-ln:LoanInterestRate"
+    description: "Contractual loan spread weighted by funded exposure drawn principal."
+    aggregation_sql: "ROUND((SUM(f.margin_bps * (f.drawn_amount * COALESCE(fx.rate_to_gbp, 1.0))) / NULLIF(SUM(f.drawn_amount * COALESCE(fx.rate_to_gbp, 1.0)), 0))::numeric, 2)"
+    allowed_groupings:
+      - "borrower"
+      - "currency"
+      - "sector"
+      - "all"
+    regulatory_framework: "Internal Capital Adequacy (ICAAP)"
+    system_of_record: "Credit Risk Pricing Subsystem"

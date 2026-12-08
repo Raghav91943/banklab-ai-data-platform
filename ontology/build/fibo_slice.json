@@ -1,0 +1,1880 @@
+{
+  "release": "master_2026Q2",
+  "source_repo": "https://github.com/edmcouncil/fibo",
+  "files_scanned": 165,
+  "files_with_errors": [],
+  "all_ontology_terms_found": 1926,
+  "terms": [
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/Corporation",
+      "kind": "owl:Class",
+      "label": "corporation",
+      "definition": "formal organization that is a legal entity (artificial person) distinct from its owners, created under the jurisdiction of the laws of a state or nation",
+      "source": "BE/LegalEntities/CorporateBodies.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/LegalEntityIdentifier",
+      "kind": "owl:Class",
+      "label": "legal entity identifier",
+      "definition": "an organization identifier that uniquely identifies a legal person as defined in ISO 17442",
+      "source": "BE/LegalEntities/LEIEntities.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/LegalEntityIdentifierScheme",
+      "kind": "owl:Class",
+      "label": "legal entity identifier scheme",
+      "definition": "a scheme that specifies the elements of an unambiguous legal entity identifier (LEI) scheme to identify the legal entities relevant to any financial transaction",
+      "source": "BE/LegalEntities/LEIEntities.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/hasOwnershipPercentage",
+      "kind": "owl:DatatypeProperty",
+      "label": "has ownership percentage",
+      "definition": "the percentage ownership interest in the owned entity owned by owning entity, if known",
+      "source": "BE/LegalEntities/LEIEntities.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/isQuantifiedBy",
+      "kind": "owl:DatatypeProperty",
+      "label": "is quantified by",
+      "definition": "indicates that something is limited to or conditional due to some rate or other statistical value",
+      "source": "BE/LegalEntities/LEIEntities.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/ContractualControl",
+      "kind": "owl:Class",
+      "label": "contractual control",
+      "definition": "control established through the terms of some contract",
+      "source": "BE/OwnershipAndControl/ControlParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/ControlledParty",
+      "kind": "owl:Class",
+      "label": "controlled party",
+      "definition": "person or organization over which some party exercises some form of authority or influence with respect to some situation",
+      "source": "BE/OwnershipAndControl/ControlParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/ControllingAlliance",
+      "kind": "owl:Class",
+      "label": "controlling alliance",
+      "definition": "group that has formed some alliance to jointly exercise control over some entity",
+      "source": "BE/OwnershipAndControl/ControlParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/CourtAppointedControl",
+      "kind": "owl:Class",
+      "label": "court appointed control",
+      "definition": "control conferred by the actions of some court, for example in the context of receivership",
+      "source": "BE/OwnershipAndControl/ControlParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/DeFactoControllingInterestParty",
+      "kind": "owl:Class",
+      "label": "de facto controlling interest party",
+      "definition": "party that exercises some control over an entity other than via explicit, legal means",
+      "source": "BE/OwnershipAndControl/ControlParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/DeJureControllingInterestParty",
+      "kind": "owl:Class",
+      "label": "de jure controlling interest party",
+      "definition": "party that has the legal authority to exercise control",
+      "source": "BE/OwnershipAndControl/ControlParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/EntityControllingParty",
+      "kind": "owl:Class",
+      "label": "entity controlling party",
+      "definition": "party that has the authority to control some legal entity",
+      "source": "BE/OwnershipAndControl/ControlParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/InfluenceBasedDeFactoControl",
+      "kind": "owl:Class",
+      "label": "influence-based de facto control",
+      "definition": "informal control that involves influence over some party",
+      "source": "BE/OwnershipAndControl/ControlParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/InfluenceBasedDeFactoControllingParty",
+      "kind": "owl:Class",
+      "label": "influence-based de facto controlling party",
+      "definition": "party that holds influence-based control over some other party",
+      "source": "BE/OwnershipAndControl/ControlParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/InvestmentBasedDeFactoControl",
+      "kind": "owl:Class",
+      "label": "investment-based de facto control",
+      "definition": "control that arises through some investment in some entity, other than via the holding of constitutional equity (shares etc.) in that entity",
+      "source": "BE/OwnershipAndControl/ControlParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/InvestmentBasedDeFactoControllingInterestParty",
+      "kind": "owl:Class",
+      "label": "investment-based de facto controlling interest party",
+      "definition": "party that holds investment-based control over some other party",
+      "source": "BE/OwnershipAndControl/ControlParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/JointControllingParty",
+      "kind": "owl:Class",
+      "label": "joint controlling party",
+      "definition": "party that collectively has the authority to control the affairs of some business organization",
+      "source": "BE/OwnershipAndControl/ControlParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/MajorityControllingParty",
+      "kind": "owl:Class",
+      "label": "majority controlling party",
+      "definition": "controlling party that possesses, either directly or indirectly, the power to direct or cause the direction of the management and policies of a legal person, whether through the ownership of a majority of voting securities, by contract, or otherwise",
+      "source": "BE/OwnershipAndControl/ControlParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/SoleControllingParty",
+      "kind": "owl:Class",
+      "label": "sole controlling party",
+      "definition": "party that has sole control over and directs the affairs of some legal entity",
+      "source": "BE/OwnershipAndControl/ControlParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/TotalOwner",
+      "kind": "owl:Class",
+      "label": "total owner",
+      "definition": "party that has 100 percent ownership some legal entity",
+      "source": "BE/OwnershipAndControl/ControlParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/hasControllingOrganizationMember",
+      "kind": "owl:ObjectProperty",
+      "label": "has controlling organization member",
+      "definition": "relates a controlled party to a controlling member of the organization",
+      "source": "BE/OwnershipAndControl/ControlParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/hasMajorityControllingParty",
+      "kind": "owl:ObjectProperty",
+      "label": "has majority controlling party",
+      "definition": "indicates a party that owns a controlling stake (over 50 percent) in the entity",
+      "source": "BE/OwnershipAndControl/ControlParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/isControllingMemberOf",
+      "kind": "owl:ObjectProperty",
+      "label": "is controlling member of",
+      "definition": "identifies a controlled organization over which the member has some measure of control",
+      "source": "BE/OwnershipAndControl/ControlParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/Affiliate",
+      "kind": "owl:Class",
+      "label": "affiliate",
+      "definition": "party that is related to a legal entity, directly, or indirectly through one or more intermediaries, and controls, or is controlled by, or is under common control with that entity, typically determined by the degree of ownership",
+      "source": "BE/OwnershipAndControl/CorporateControl.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControlledAffiliate",
+      "kind": "owl:Class",
+      "label": "controlled affiliate",
+      "definition": "controlled party in an affiliation situation",
+      "source": "BE/OwnershipAndControl/CorporateControl.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControllingAffiliate",
+      "kind": "owl:Class",
+      "label": "controlling affiliate",
+      "definition": "controlling party in an affiliation situation",
+      "source": "BE/OwnershipAndControl/CorporateControl.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/SignificantShareholder",
+      "kind": "owl:Class",
+      "label": "significant shareholder",
+      "definition": "party that owns a significant voting stake in an organization that is less than 50 percent but greater than some threshold",
+      "source": "BE/OwnershipAndControl/CorporateControl.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/TotalControllingInterestParty",
+      "kind": "owl:Class",
+      "label": "total controlling interest party",
+      "definition": "voting shareholder that owns 100 percent of the voting shares in some legal entity",
+      "source": "BE/OwnershipAndControl/CorporateControl.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/hasControllingAffiliate",
+      "kind": "owl:ObjectProperty",
+      "label": "has controlling affiliate",
+      "definition": "is directly, or indirectly through one or more intermediaries, controlled by",
+      "source": "BE/OwnershipAndControl/CorporateControl.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isAffiliateOf",
+      "kind": "owl:ObjectProperty",
+      "label": "is affiliate of",
+      "definition": "relates a party which directly, or indirectly through one or more intermediaries, controls, or is controlled by, or is under common control by another party to that party",
+      "source": "BE/OwnershipAndControl/CorporateControl.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isControllingAffiliateOf",
+      "kind": "owl:ObjectProperty",
+      "label": "is controlling affiliate of",
+      "definition": "controls directly, or indirectly through one or more intermediaries",
+      "source": "BE/OwnershipAndControl/CorporateControl.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/BeneficialOwnership",
+      "kind": "owl:Class",
+      "label": "beneficial ownership",
+      "definition": "situation linking party that enjoys the benefits of ownership (such as receipt of income) of something even though its ownership (title) may be in the name of another party (called a nominee or registered owner) to the asset that they own",
+      "source": "BE/OwnershipAndControl/CorporateOwnership.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/BoardCompositionControl",
+      "kind": "owl:Class",
+      "label": "board composition control",
+      "definition": "situation in which a voting shareholder, entity owner, or some other party in the case of a not-for-profit organization, appoints and/or nominates someone to the board of directors of an organization for some period of time",
+      "source": "BE/OwnershipAndControl/Executives.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/ControllingNominee",
+      "kind": "owl:Class",
+      "label": "controlling nominee",
+      "definition": "party that holds legal title to an asset (e.g., stocks, bonds, or property) on behalf of the beneficial owner",
+      "source": "BE/OwnershipAndControl/Executives.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/delegatesControlTo",
+      "kind": "owl:ObjectProperty",
+      "label": "delegatesControlTo",
+      "definition": "",
+      "source": "BE/OwnershipAndControl/Executives.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/hasDelegatedControlOf",
+      "kind": "owl:ObjectProperty",
+      "label": "hasDelegatedControlOf",
+      "definition": "",
+      "source": "BE/OwnershipAndControl/Executives.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/ControllingEquity",
+      "kind": "owl:Class",
+      "label": "controlling equity",
+      "definition": "shareholders's equity that formally confers control in the entity, either by law or as explicitly stated in a corresponding equity instrument",
+      "source": "BE/OwnershipAndControl/OwnershipParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/EntityOwner",
+      "kind": "owl:Class",
+      "label": "entity owner",
+      "definition": "owner (person, group of people, or other business entity) that owns, or holds an ownership interest in, a formal business organization",
+      "source": "BE/OwnershipAndControl/OwnershipParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/EntityOwnership",
+      "kind": "owl:Class",
+      "label": "entity ownership",
+      "definition": "ownership by some party of an interest in some non-governmental formal organization",
+      "source": "BE/OwnershipAndControl/OwnershipParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/ForeignBranchOwnership",
+      "kind": "owl:Class",
+      "label": "foreign branch ownership",
+      "definition": "ownership by some party of some formal organization or organizational sub-unit that is a foreign affiliate and legally part of the owning entity",
+      "source": "BE/OwnershipAndControl/OwnershipParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/Investor",
+      "kind": "owl:Class",
+      "label": "investor",
+      "definition": "party that owns some stake in some organization by way of investment",
+      "source": "BE/OwnershipAndControl/OwnershipParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/hasDirectOwnership",
+      "kind": "owl:ObjectProperty",
+      "label": "has direct ownership",
+      "definition": "relates a formal organization to the situation in which it is owned directly by another entity",
+      "source": "BE/OwnershipAndControl/OwnershipParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/hasInvestmentOwnership",
+      "kind": "owl:ObjectProperty",
+      "label": "has investment ownership",
+      "definition": "relates a legal person to the context in which it owns a formal organization",
+      "source": "BE/OwnershipAndControl/OwnershipParties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/Borrower",
+      "kind": "owl:Class",
+      "label": "borrower",
+      "definition": "party to a credit agreement that is obligated to repay the amount borrowed (principal) with interest and other fees according to the terms of the instrument",
+      "source": "FBC/DebtAndEquities/Debt.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/BorrowerIdentificationScheme",
+      "kind": "owl:Class",
+      "label": "borrower identification scheme",
+      "definition": "system for allocating identifiers to borrowers",
+      "source": "FBC/DebtAndEquities/Debt.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/BorrowerIdentifier",
+      "kind": "owl:Class",
+      "label": "borrower identifier",
+      "definition": "sequence of characters, capable of uniquely identifying a borrower",
+      "source": "FBC/DebtAndEquities/Debt.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CommittedCreditFacility",
+      "kind": "owl:Class",
+      "label": "committed credit facility",
+      "definition": "credit facility that is a confirmed source of financing for the borrower, as long as the borrower meets the conditions of the agreement",
+      "source": "FBC/DebtAndEquities/Debt.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditAgreement",
+      "kind": "owl:Class",
+      "label": "credit agreement",
+      "definition": "contractual agreement in which a debtor receives something of value and typically agrees to repay the creditor by some date in the future, in some form (e.g., cash, securities, etc.), generally with interest",
+      "source": "FBC/DebtAndEquities/Debt.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditAgreementRepaidPeriodically",
+      "kind": "owl:Class",
+      "label": "credit agreement repaid periodically",
+      "definition": "credit agreement in which the principal and accrued interest may be periodically repaid or exchanged",
+      "source": "FBC/DebtAndEquities/Debt.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditFacility",
+      "kind": "owl:Class",
+      "label": "credit facility",
+      "definition": "credit agreement that allows the borrower to periodically take out money over an extended period of time rather than reapplying for a loan every time they need funds",
+      "source": "FBC/DebtAndEquities/Debt.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/Creditor",
+      "kind": "owl:Class",
+      "label": "creditor",
+      "definition": "a party to whom an obligation, such as an amount of money, or good, or performance of some service exists",
+      "source": "FBC/DebtAndEquities/Debt.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/Debtor",
+      "kind": "owl:Class",
+      "label": "debtor",
+      "definition": "a party that owes a debt or other obligation to another party",
+      "source": "FBC/DebtAndEquities/Debt.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/Lender",
+      "kind": "owl:Class",
+      "label": "lender",
+      "definition": "a party that extends credit or money to a borrower with the expectation of being repaid, usually with interest",
+      "source": "FBC/DebtAndEquities/Debt.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/RetailCreditFacility",
+      "kind": "owl:Class",
+      "label": "retail credit facility",
+      "definition": "credit facility that is a loan or line of credit used by retailers and real estate companies",
+      "source": "FBC/DebtAndEquities/Debt.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/UncommittedCreditFacility",
+      "kind": "owl:Class",
+      "label": "uncommitted credit facility",
+      "definition": "credit facility that has yet to be confirmed as a source of financing for the borrower",
+      "source": "FBC/DebtAndEquities/Debt.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/hasBorrower",
+      "kind": "owl:ObjectProperty",
+      "label": "has borrower",
+      "definition": "relates a contract, such as a debt instrument or credit agreement, to one or more parties that are incurring the debt",
+      "source": "FBC/DebtAndEquities/Debt.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/hasCreditLimit",
+      "kind": "owl:ObjectProperty",
+      "label": "has credit limit",
+      "definition": "specifies the maximum amount of credit that may be borrowed with respect to a specific agreement (e.g. for line of credit)",
+      "source": "FBC/DebtAndEquities/Debt.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/hasLender",
+      "kind": "owl:ObjectProperty",
+      "label": "has lender",
+      "definition": "relates a contract, such as a debt instrument or credit agreement, to one or more parties that are financing the debt",
+      "source": "FBC/DebtAndEquities/Debt.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/DebtInstrument",
+      "kind": "owl:Class",
+      "label": "debt instrument",
+      "definition": "financial instrument and credit agreement evidencing monies owed by the issuer to the holder on terms as specified",
+      "source": "FBC/FinancialInstruments/FinancialInstruments.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/BusinessRegistries/BusinessRegistry",
+      "kind": "owl:Class",
+      "label": "business registry",
+      "definition": "registry for registering and maintaining information about business entities",
+      "source": "FBC/FunctionalEntities/BusinessRegistries.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/BusinessRegistries/BusinessRegistryEntry",
+      "kind": "owl:Class",
+      "label": "business registry entry",
+      "definition": "entry in a business registry",
+      "source": "FBC/FunctionalEntities/BusinessRegistries.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/BusinessRegistries/LegalEntityIdentifierRegistry",
+      "kind": "owl:Class",
+      "label": "legal entity identifier registry",
+      "definition": "registry for registering and maintaining information about business entities for a particular jurisdiction",
+      "source": "FBC/FunctionalEntities/BusinessRegistries.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/BusinessRegistries/LegalEntityIdentifierRegistryEntry",
+      "kind": "owl:Class",
+      "label": "legal entity identifier registry entry",
+      "definition": "entry in a legal entity identifier registry that conforms to ISO 17442 and the Global Legal Entity Identifier Foundation (GLEIF) Common Data Format (CDF)",
+      "source": "FBC/FunctionalEntities/BusinessRegistries.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/NorthAmericanEntities/USNationalInformationCenterControlledVocabularies/NationalInformationCenterControlledVocabulary",
+      "kind": "owl:Class",
+      "label": "National Information Center (NIC) controlled vocabulary",
+      "definition": "controlled vocabulary that characterizes some feature or aspect of content about a financial service provider managed in the National Information Center (NIC) repository",
+      "source": "FBC/FunctionalEntities/NorthAmericanEntities/USNationalInformationCenterControlledVocabularies.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/ClientsAndAccounts/AccountOwnership",
+      "kind": "owl:Class",
+      "label": "account ownership",
+      "definition": "holding of an account",
+      "source": "FBC/ProductsAndServices/ClientsAndAccounts.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/Currency",
+      "kind": "owl:Class",
+      "label": "currency",
+      "definition": "medium of exchange value, defined by reference to the geographical location of the monetary authorities responsible for it",
+      "source": "FND/Accounting/CurrencyAmount.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/MonetaryAmount",
+      "kind": "owl:Class",
+      "label": "monetary amount",
+      "definition": "measure that is an amount of money specified in monetary units",
+      "source": "FND/Accounting/CurrencyAmount.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasCurrency",
+      "kind": "owl:ObjectProperty",
+      "label": "has currency",
+      "definition": "specifies the medium of exchange value in which something, such as a monetary amount is denominated",
+      "source": "FND/Accounting/CurrencyAmount.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasMonetaryAmount",
+      "kind": "owl:ObjectProperty",
+      "label": "has monetary amount",
+      "definition": "specifies a value for something in terms of an amount of money and the currency in which it is denoted",
+      "source": "FND/Accounting/CurrencyAmount.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasRateValue",
+      "kind": "owl:DatatypeProperty",
+      "label": "has rate value",
+      "definition": "has a value for a rate expressed as a number (may be a percentage or raw number)",
+      "source": "FND/Accounting/CurrencyAmount.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/Commitment",
+      "kind": "owl:Class",
+      "label": "commitment",
+      "definition": "promise made by some party to act or refrain from acting in some manner",
+      "source": "FND/Agreements/Agreements.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/CommitmentAtLarge",
+      "kind": "owl:Class",
+      "label": "commitment at large",
+      "definition": "commitment made by some party without direct involvement from the potential beneficiaries of that commitment",
+      "source": "FND/Agreements/Agreements.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/Obligor",
+      "kind": "owl:Class",
+      "label": "obligor",
+      "definition": "party that is bound legally or by agreement to repay a debt, make a payment, do something, or refrain from doing something",
+      "source": "FND/Agreements/Agreements.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/UnilateralCommitment",
+      "kind": "owl:Class",
+      "label": "unilateral commitment",
+      "definition": "commitment (promise or obligation) made by one party without requiring a reciprocal promise from another party",
+      "source": "FND/Agreements/Agreements.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/Contract",
+      "kind": "owl:Class",
+      "label": "contract",
+      "definition": "voluntary, deliberate agreement between competent parties to which the parties agree to be legally bound, and for which the parties provide valuable consideration",
+      "source": "FND/Agreements/Contracts.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/ContractParty",
+      "kind": "owl:Class",
+      "label": "contract party",
+      "definition": "legally competent party that has entered into a binding agreement, accepting and conceding obligations, responsibilities, and benefits as specified",
+      "source": "FND/Agreements/Contracts.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/ContractualCommitment",
+      "kind": "owl:Class",
+      "label": "contractual commitment",
+      "definition": "provision specifying something that the contracting parties agree to, i.e., a promise or pledge made by one of the parties to perform some action or fulfill some duty",
+      "source": "FND/Agreements/Contracts.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/ContractualElement",
+      "kind": "owl:Class",
+      "label": "contractual element",
+      "definition": "element, such as an arrangement, provision, requirement, rule, specification, and standard that forms an integral part of an agreement",
+      "source": "FND/Agreements/Contracts.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/WrittenContract",
+      "kind": "owl:Class",
+      "label": "written contract",
+      "definition": "formal contract that is written and signed by the parties thereto",
+      "source": "FND/Agreements/Contracts.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/hasContractParty",
+      "kind": "owl:ObjectProperty",
+      "label": "has contract party",
+      "definition": "indicates a party that has entered into a binding agreement, accepting and conceding obligations, responsibilities, and benefits as specified",
+      "source": "FND/Agreements/Contracts.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/AssessmentReport",
+      "kind": "owl:Class",
+      "label": "assessment report",
+      "definition": "report that includes an opinion, judgement, appraisal, or view about something and typically the methodology and raw inputs used to arrive at that opinion",
+      "source": "FND/Arrangements/Assessments.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/LegalConstruct",
+      "kind": "owl:Class",
+      "label": "legal construct",
+      "definition": "something which is conferred by way of law or contract, such as a right",
+      "source": "FND/Law/LegalCapacity.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/LegalObligation",
+      "kind": "owl:Class",
+      "label": "legal obligation",
+      "definition": "an obligation or duty that is enforceable by a court",
+      "source": "FND/Law/LegalCapacity.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/LegalRight",
+      "kind": "owl:Class",
+      "label": "legal right",
+      "definition": "personal right, privilege, or benefit that a government, contract, or law provides or protects, making an individual or entity eligible to receive something",
+      "source": "FND/Law/LegalCapacity.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations/Group",
+      "kind": "owl:Class",
+      "label": "group",
+      "definition": "collection of agents (people, organizations, software agents, etc.) that are considered as a unit",
+      "source": "FND/Organizations/FormalOrganizations.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/Control",
+      "kind": "owl:Class",
+      "label": "control",
+      "definition": "situation in which some party has the power to direct or strongly influence the direction of the management and policies related to something",
+      "source": "FND/OwnershipAndControl/Control.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/ControlledThing",
+      "kind": "owl:Class",
+      "label": "controlled thing",
+      "definition": "something over which some party exercises some form of control with respect to some situation",
+      "source": "FND/OwnershipAndControl/Control.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/ControllingParty",
+      "kind": "owl:Class",
+      "label": "controlling party",
+      "definition": "actor that exercises some form of control in the context of some situation",
+      "source": "FND/OwnershipAndControl/Control.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/DeFactoControl",
+      "kind": "owl:Class",
+      "label": "de facto control",
+      "definition": "control that exists informally and is accepted, although not formally recognized",
+      "source": "FND/OwnershipAndControl/Control.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/DeJureControl",
+      "kind": "owl:Class",
+      "label": "de jure control",
+      "definition": "control that exists as a matter of law, i.e., legitimate, legal control of something",
+      "source": "FND/OwnershipAndControl/Control.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/hasControllingParty",
+      "kind": "owl:ObjectProperty",
+      "label": "has controlling party",
+      "definition": "indicates the party that exercises authority or influence over something",
+      "source": "FND/OwnershipAndControl/Control.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/hasPartyInControl",
+      "kind": "owl:ObjectProperty",
+      "label": "has party in control",
+      "definition": "indicates the actor in the context of a control situation",
+      "source": "FND/OwnershipAndControl/Control.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/involvesControlledThing",
+      "kind": "owl:ObjectProperty",
+      "label": "involves controlled thing",
+      "definition": "indicates something controlled in the context of a control situation",
+      "source": "FND/OwnershipAndControl/Control.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/isControlledPartyOf",
+      "kind": "owl:ObjectProperty",
+      "label": "is controlled party of",
+      "definition": "indicates a controlling party that has some amount of authority or influence over it",
+      "source": "FND/OwnershipAndControl/Control.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/isControlledThingIn",
+      "kind": "owl:ObjectProperty",
+      "label": "is controlled thing in",
+      "definition": "indicates the context of control in which something is being controlled",
+      "source": "FND/OwnershipAndControl/Control.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/isControllingPartyIn",
+      "kind": "owl:ObjectProperty",
+      "label": "is controlling party in",
+      "definition": "indicates the context of control in which the party plays the role of controlling something",
+      "source": "FND/OwnershipAndControl/Control.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/isControllingPartyOf",
+      "kind": "owl:ObjectProperty",
+      "label": "is controlling party of",
+      "definition": "indicates something that a controlling party has some amount of authority or influence over",
+      "source": "FND/OwnershipAndControl/Control.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/isInitiallyControlledOn",
+      "kind": "owl:DatatypeProperty",
+      "label": "is initially controlled on",
+      "definition": "indicates the date or date and time that some level of authority or influence was first put in place",
+      "source": "FND/OwnershipAndControl/Control.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/isPartyControlling",
+      "kind": "owl:ObjectProperty",
+      "label": "is party controlling",
+      "definition": "indicates something controlled that a controlling party has some amount of authority or influence over",
+      "source": "FND/OwnershipAndControl/Control.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/Income",
+      "kind": "owl:Class",
+      "label": "income",
+      "definition": "revenue received during a period of time",
+      "source": "FND/OwnershipAndControl/Ownership.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/OwnersEquity",
+      "kind": "owl:Class",
+      "label": "owners' equity",
+      "definition": "owners' share in a business plus operating profit",
+      "source": "FND/OwnershipAndControl/Ownership.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/Ownership",
+      "kind": "owl:Class",
+      "label": "ownership",
+      "definition": "situation in which some party holds the legal title to something (explicitly or implicitly) and has the right to transfer that title and/or possession",
+      "source": "FND/OwnershipAndControl/Ownership.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/ShareholdersEquity",
+      "kind": "owl:Class",
+      "label": "shareholders' equity",
+      "definition": "equity that is manifested in the form of shares in an entity, fund or structured product",
+      "source": "FND/OwnershipAndControl/Ownership.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/isOwnedBy",
+      "kind": "owl:ObjectProperty",
+      "label": "is owned by",
+      "definition": "indicates something that someone owns",
+      "source": "FND/OwnershipAndControl/Ownership.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/owns",
+      "kind": "owl:ObjectProperty",
+      "label": "owns",
+      "definition": "indicates something that a party holds title to and may possess",
+      "source": "FND/OwnershipAndControl/Ownership.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/OwnershipAndControl/OwnershipControlSituation",
+      "kind": "owl:Class",
+      "label": "ownership control situation",
+      "definition": "situation in which some party owns and controls something",
+      "source": "FND/OwnershipAndControl/OwnershipAndControl.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/OwnershipAndControl/isOwnedAndControlledBy",
+      "kind": "owl:ObjectProperty",
+      "label": "is owned and controlled by",
+      "definition": "relates something to the party that owns, influences, manages and directs it",
+      "source": "FND/OwnershipAndControl/OwnershipAndControl.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/OwnershipAndControl/ownsAndControls",
+      "kind": "owl:ObjectProperty",
+      "label": "owns and controls",
+      "definition": "directs and exercises authoritative or dominating influence over some thing that is also owned",
+      "source": "FND/OwnershipAndControl/OwnershipAndControl.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Parties/Parties/PartyRoleIdentificationScheme",
+      "kind": "owl:Class",
+      "label": "party role identification scheme",
+      "definition": "system for allocating identifiers to roles that parties play",
+      "source": "FND/Parties/Parties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Parties/Parties/PartyRoleIdentifier",
+      "kind": "owl:Class",
+      "label": "party role identifier",
+      "definition": "sequence of characters, capable of uniquely identifying a party based on a specific role that they play in some context",
+      "source": "FND/Parties/Parties.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/ProductsAndServices/Buyer",
+      "kind": "owl:Class",
+      "label": "buyer",
+      "definition": "party that purchases something in exchange for money or other consideration under a contract of sale",
+      "source": "FND/ProductsAndServices/ProductsAndServices.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/ProductsAndServices/Customer",
+      "kind": "owl:Class",
+      "label": "customer",
+      "definition": "party that receives or consumes products (goods or services) and has the ability to choose between different products and suppliers",
+      "source": "FND/ProductsAndServices/ProductsAndServices.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/controls",
+      "kind": "owl:ObjectProperty",
+      "label": "controls",
+      "definition": "",
+      "source": "FND/OwnershipAndControl/Control.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/isControlledBy",
+      "kind": "owl:ObjectProperty",
+      "label": "isControlledBy",
+      "definition": "",
+      "source": "FND/OwnershipAndControl/Control.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/TransactionsExt/REATransactions/EconomicCommitment",
+      "kind": "owl:Class",
+      "label": "economic commitment",
+      "definition": "Some Commitment which forms part of the subject of some Transaction, being an undertaking by one or other of the parties to the transaction, extended to the other party to that same transaction.",
+      "source": "FND/TransactionsExt/REATransactions.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/TransactionsExt/REATransactions/EconomicContractTermsSet",
+      "kind": "owl:Class",
+      "label": "economic contract commitment",
+      "definition": "Terms underlying the contract for a transaction.",
+      "source": "FND/TransactionsExt/REATransactions.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/TransactionsExt/REATransactions/setsOutContractualEconomicCommitment",
+      "kind": "owl:ObjectProperty",
+      "label": "sets out contractual economic commitment",
+      "definition": "The economic commitment set out in the terms to the contract which formalizes the agreement to the transaction.",
+      "source": "FND/TransactionsExt/REATransactions.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoanApplications/AllBorrowersMonthlyIncome",
+      "kind": "owl:Class",
+      "label": "all borrowers' monthly income",
+      "definition": "total monthly qualifying income for all borrowers on the loan",
+      "source": "LOAN/LoansGeneral/LoanApplications.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoanApplications/BorrowerAssessment",
+      "kind": "owl:Class",
+      "label": "borrower assessment",
+      "definition": "assessment report detailing information about the borrower and their credit history that may be relevant to the loan application",
+      "source": "LOAN/LoansGeneral/LoanApplications.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoanApplications/BorrowerMonthlyIncome",
+      "kind": "owl:Class",
+      "label": "borrower monthly income",
+      "definition": "total monthly qualifying income of a potential borrower",
+      "source": "LOAN/LoansGeneral/LoanApplications.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/LenderLienPosition",
+      "kind": "owl:Class",
+      "label": "lender lien position",
+      "definition": "classifier indicating whether the lender has the primary lien position with respect to an asset used as collateral for the loan",
+      "source": "LOAN/LoansGeneral/Loans.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/Loan",
+      "kind": "owl:Class",
+      "label": "loan",
+      "definition": "debt instrument whereby one party extends money or credit to another party (or parties) with the understanding that the borrowed money will be repaid according to the terms of the contract",
+      "source": "LOAN/LoansGeneral/Loans.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/OwnershipInterest",
+      "kind": "owl:Class",
+      "label": "ownership interest",
+      "definition": "classifier indicating the nature of the applicant's or borrower's ownership or leasehold interest in an asset used as collateral for the loan",
+      "source": "LOAN/LoansGeneral/Loans.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/BorrowerDataProtectionRequirement",
+      "kind": "owl:Class",
+      "label": "borrower data protection requirement",
+      "definition": "",
+      "source": "LOAN/LoansGeneral/LoansRegulatory.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/BorrowerDisclosureRequirement",
+      "kind": "owl:Class",
+      "label": "borrower disclosure requirement",
+      "definition": "",
+      "source": "LOAN/LoansGeneral/LoansRegulatory.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/BorrowerRight",
+      "kind": "owl:Class",
+      "label": "borrower right",
+      "definition": "",
+      "source": "LOAN/LoansGeneral/LoansRegulatory.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/ConsumerCreditRequirement",
+      "kind": "owl:Class",
+      "label": "consumer credit requirement",
+      "definition": "Requirement set out on the lender about how they must treat the appliction to a loan",
+      "source": "LOAN/LoansGeneral/LoansRegulatory.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/ConsumerRight",
+      "kind": "owl:Class",
+      "label": "consumer right",
+      "definition": "",
+      "source": "LOAN/LoansGeneral/LoansRegulatory.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/DataProtectionRequirement",
+      "kind": "owl:Class",
+      "label": "data protection requirement",
+      "definition": "Requirements defining how data about individuals is held. Example is the EU DA directive and laws, which make the data the property of the individual that data is about. Covers - what information i sheld - who information can be divulged to. - the individual's rights in respect of that information Privacy regulations cover most of this. EU defines \"Personal Data\" and \"Sensitive Personal Data\". For credit reference agencies the latter would be covered. More detail about whether they can divulge facts which are not subject to formal judgements etc.",
+      "source": "LOAN/LoansGeneral/LoansRegulatory.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/DisclosureRequirement",
+      "kind": "owl:Class",
+      "label": "disclosure requirement",
+      "definition": "Requirement for disclosure to borrowers or potential borrowers. There are two kinds of disclosure requirement: 1. Disclosure about the information held on the borrower 2. Disclsure about the product.",
+      "source": "LOAN/LoansGeneral/LoansRegulatory.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/LenderRight",
+      "kind": "owl:Class",
+      "label": "lender right",
+      "definition": "Rights on the lender to protect them against loss. furthe rNtoes: Logically, considering the two parties, they both have protecxtion mechanisms. so while the lender has protecxtion mechanisms through mortgage insurance, and the consumer has protextion mechanisms such as good faith estimates. also the agencies (see Consumer Protection Agency), an instance of which is the CFPB in the US (just set up). Lender rights are: - expressed in the Contract Consumer protection develops becaues the contract is written by the potential Lender. So the rights are introcued to rectify the imbalance between the two parties. Same goes for insurance. consumer protection laws (governe dby the relevant consumer protection agency. So the lender protexts itself as it writes th contract AND does the things it needs to do to protext itself, but on the approval process, and with later instruments such as insurance. Interestingly., it is the Borrower who pays for this by paying for credit reports etc. So the borrower protects itself by other mechanisms. Caveat emptor - displaced by regulation (the buyer is protected by regulation). Uberimae Fidae - in the utmost good faith. Mortgage Insurance is an additional means of mitigating the risk, that the lended may have., so if the information assessed is not accurate, or if the borrower's situation changes for the worse. then the risk rating may go down. So the Mortgage Insurance is a further strategy which mitigates any shortfall in the Lender Righrs that you may have - ie someone guarantees. In the US you can also avoid that by having paid a deposit. PIMI: Principal, Interst and Morgage Insurance. So the Borrower pays towards the MI, esxcept if they have paid a given amount as deposit. there are 2 types of MI: 1. protects the lender in the event of borrower degault 2. Insurance for \"Incapacity to pay the mortage\" (these can be bought off the shelf - can combine health, unemployment etc.). - this is the Borrower mitigating their own risk. Prevents foreclosure. Similar to general sickness etc. Where the lender charges for MI, the cost is passed onto the Borrower. e.g. if there is a % valuation (e.g. 70% in Aus, 80% in US for example) then no insurance is required.",
+      "source": "LOAN/LoansGeneral/LoansRegulatory.rdf"
+    }
+  ],
+  "edges": [
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/hasOwnershipPercentage",
+      "relation": "rdfs:subPropertyOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/isQuantifiedBy"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/ContractualControl",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/DeJureControl"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/ControlledParty",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/ControlledThing"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/ControllingAlliance",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/FormalOrganizations/Group"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/CourtAppointedControl",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/DeJureControl"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/DeFactoControllingInterestParty",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/ControllingParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/DeJureControllingInterestParty",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/ControllingParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/EntityControllingParty",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/ControllingParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/InfluenceBasedDeFactoControl",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/DeFactoControl"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/InfluenceBasedDeFactoControllingParty",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/DeFactoControllingInterestParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/InvestmentBasedDeFactoControl",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/DeFactoControl"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/InvestmentBasedDeFactoControllingInterestParty",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/DeFactoControllingInterestParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/InvestmentBasedDeFactoControllingInterestParty",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/Investor"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/JointControllingParty",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/EntityControllingParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/MajorityControllingParty",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/EntityControllingParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/SoleControllingParty",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/EntityControllingParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/hasControllingOrganizationMember",
+      "relation": "rdfs:domain",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/ControlledParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/hasControllingOrganizationMember",
+      "relation": "rdfs:subPropertyOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/hasControllingParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/hasMajorityControllingParty",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/MajorityControllingParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/hasMajorityControllingParty",
+      "relation": "rdfs:subPropertyOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/isControlledPartyOf"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/isControllingMemberOf",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/ControlledParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/isControllingMemberOf",
+      "relation": "rdfs:subPropertyOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/isPartyControlling"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControlledAffiliate",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/ControlledParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControlledAffiliate",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/Affiliate"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControllingAffiliate",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/MajorityControllingParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControllingAffiliate",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/Affiliate"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/TotalControllingInterestParty",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/ControlParties/TotalOwner"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/TotalControllingInterestParty",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/SignificantShareholder"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/hasControllingAffiliate",
+      "relation": "rdfs:domain",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControlledAffiliate"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/hasControllingAffiliate",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControllingAffiliate"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/hasControllingAffiliate",
+      "relation": "rdfs:subPropertyOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isAffiliateOf"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isAffiliateOf",
+      "relation": "rdfs:domain",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/Affiliate"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isAffiliateOf",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/Affiliate"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isControllingAffiliateOf",
+      "relation": "rdfs:domain",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControllingAffiliate"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isControllingAffiliateOf",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/ControlledAffiliate"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isControllingAffiliateOf",
+      "relation": "rdfs:subPropertyOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/isAffiliateOf"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateOwnership/BeneficialOwnership",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/Ownership"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/Executives/BoardCompositionControl",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/Control"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/ControllingEquity",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/ShareholdersEquity"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/EntityOwnership",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/Ownership"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/ForeignBranchOwnership",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/EntityOwnership"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/Investor",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/EntityOwner"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/Investor",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/ContractParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/hasDirectOwnership",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/EntityOwnership"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/hasInvestmentOwnership",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/OwnershipParties/EntityOwnership"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/Borrower",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/Debtor"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/Borrower",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/ContractParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/Borrower",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/ProductsAndServices/Customer"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/BorrowerIdentificationScheme",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Parties/Parties/PartyRoleIdentificationScheme"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/BorrowerIdentifier",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Parties/Parties/PartyRoleIdentifier"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CommittedCreditFacility",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditFacility"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditAgreement",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/WrittenContract"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditAgreementRepaidPeriodically",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditAgreement"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditFacility",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditAgreementRepaidPeriodically"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/Debtor",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/Obligor"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/Lender",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/Creditor"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/Lender",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/ContractParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/RetailCreditFacility",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CommittedCreditFacility"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/UncommittedCreditFacility",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditFacility"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/hasBorrower",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/Borrower"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/hasBorrower",
+      "relation": "rdfs:subPropertyOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/hasContractParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/hasCreditLimit",
+      "relation": "rdfs:subPropertyOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasMonetaryAmount"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/hasLender",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/Lender"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/hasLender",
+      "relation": "rdfs:subPropertyOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/hasContractParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/DebtInstrument",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditAgreement"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/BusinessRegistries/LegalEntityIdentifierRegistry",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/BusinessRegistries/BusinessRegistry"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/BusinessRegistries/LegalEntityIdentifierRegistryEntry",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FBC/FunctionalEntities/BusinessRegistries/BusinessRegistryEntry"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/ClientsAndAccounts/AccountOwnership",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/Ownership"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasCurrency",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/Currency"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasMonetaryAmount",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/MonetaryAmount"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/CommitmentAtLarge",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/UnilateralCommitment"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/UnilateralCommitment",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/Commitment"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/ContractualCommitment",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/ContractualElement"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/WrittenContract",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/Contract"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/hasContractParty",
+      "relation": "rdfs:domain",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/Contract"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/hasContractParty",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/ContractParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/DeFactoControl",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/Control"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/DeJureControl",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/LegalConstruct"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/DeJureControl",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/Control"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/hasControllingParty",
+      "relation": "rdfs:domain",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/ControlledThing"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/hasControllingParty",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/ControllingParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/hasPartyInControl",
+      "relation": "rdfs:domain",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/Control"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/hasPartyInControl",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/ControllingParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/involvesControlledThing",
+      "relation": "rdfs:domain",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/Control"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/involvesControlledThing",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/ControlledThing"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/isControlledPartyOf",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/ControllingParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/isControlledThingIn",
+      "relation": "rdfs:domain",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/ControlledThing"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/isControlledThingIn",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/Control"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/isControllingPartyIn",
+      "relation": "rdfs:domain",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/ControllingParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/isControllingPartyIn",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/Control"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/isControllingPartyOf",
+      "relation": "rdfs:domain",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/ControllingParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/isPartyControlling",
+      "relation": "rdfs:domain",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/ControllingParty"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/isPartyControlling",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/ControlledThing"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/Income",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/MonetaryAmount"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/ShareholdersEquity",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/OwnersEquity"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/OwnershipAndControl/isOwnedAndControlledBy",
+      "relation": "rdfs:subPropertyOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/isOwnedBy"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/OwnershipAndControl/isOwnedAndControlledBy",
+      "relation": "rdfs:subPropertyOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/isControlledBy"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/OwnershipAndControl/ownsAndControls",
+      "relation": "rdfs:subPropertyOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/owns"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/OwnershipAndControl/ownsAndControls",
+      "relation": "rdfs:subPropertyOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/controls"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/ProductsAndServices/Customer",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/ProductsAndServices/Buyer"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/TransactionsExt/REATransactions/EconomicCommitment",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Agreements/Commitment"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/TransactionsExt/REATransactions/EconomicContractTermsSet",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/ContractualCommitment"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/TransactionsExt/REATransactions/setsOutContractualEconomicCommitment",
+      "relation": "rdfs:domain",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/TransactionsExt/REATransactions/EconomicContractTermsSet"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/FND/TransactionsExt/REATransactions/setsOutContractualEconomicCommitment",
+      "relation": "rdfs:range",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/ContractualCommitment"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoanApplications/AllBorrowersMonthlyIncome",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/MonetaryAmount"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoanApplications/AllBorrowersMonthlyIncome",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/Income"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoanApplications/BorrowerAssessment",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Assessments/AssessmentReport"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoanApplications/BorrowerMonthlyIncome",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/MonetaryAmount"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoanApplications/BorrowerMonthlyIncome",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Ownership/Income"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/Loan",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditAgreementRepaidPeriodically"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/Loan",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/DebtInstrument"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/BorrowerDataProtectionRequirement",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/DataProtectionRequirement"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/BorrowerDisclosureRequirement",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/DisclosureRequirement"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/BorrowerRight",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/ConsumerRight"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/ConsumerCreditRequirement",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/LegalObligation"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/ConsumerRight",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/LegalRight"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/DataProtectionRequirement",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/LegalObligation"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/DisclosureRequirement",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/ConsumerCreditRequirement"
+    },
+    {
+      "source": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/LoansRegulatory/LenderRight",
+      "relation": "rdfs:subClassOf",
+      "target": "https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/LegalRight"
+    }
+  ],
+  "mappings": [
+    {
+      "source": "metric:funded_exposure",
+      "declared_fibo": "fibo-loan-ln:PrincipalBalance",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "metric:committed_exposure",
+      "declared_fibo": "fibo-loan-ln:CommittedAmount",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "metric:undrawn_commitment",
+      "declared_fibo": "fibo-loan-ln:AvailableCommitment",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "metric:weighted_average_margin",
+      "declared_fibo": "fibo-loan-ln:LoanInterestRate",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "fact_loan_facility.facility_id (fibo_class)",
+      "declared_fibo": "fibo-loan-ln:CreditFacility",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditFacility"
+      ]
+    },
+    {
+      "source": "fact_loan_facility.facility_id (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-rel-rel:hasIdentity",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "fact_loan_facility.borrower_party_id (fibo_class)",
+      "declared_fibo": "fibo-loan-ln:Borrower",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/Borrower"
+      ]
+    },
+    {
+      "source": "fact_loan_facility.borrower_party_id (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-agr-agr:hasObligor",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "fact_loan_facility.lender_party_id (fibo_class)",
+      "declared_fibo": "fibo-loan-ln:Lender",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/Lender"
+      ]
+    },
+    {
+      "source": "fact_loan_facility.lender_party_id (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-agr-agr:hasObligee",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "fact_loan_facility.commitment_amount (fibo_class)",
+      "declared_fibo": "fibo-loan-ln:CommittedAmount",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "fact_loan_facility.commitment_amount (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-acc-cur:hasMonetaryAmount",
+      "resolved_iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasMonetaryAmount",
+      "status": "VERIFIED_EXACT_IRI",
+      "possible_candidates": [
+        "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasMonetaryAmount"
+      ]
+    },
+    {
+      "source": "fact_loan_facility.drawn_amount (fibo_class)",
+      "declared_fibo": "fibo-loan-ln:PrincipalBalance",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "fact_loan_facility.drawn_amount (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-acc-cur:hasMonetaryAmount",
+      "resolved_iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasMonetaryAmount",
+      "status": "VERIFIED_EXACT_IRI",
+      "possible_candidates": [
+        "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasMonetaryAmount"
+      ]
+    },
+    {
+      "source": "fact_loan_facility.currency (fibo_class)",
+      "declared_fibo": "fibo-fnd-acc-cur:Currency",
+      "resolved_iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/Currency",
+      "status": "VERIFIED_EXACT_IRI",
+      "possible_candidates": [
+        "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/Currency"
+      ]
+    },
+    {
+      "source": "fact_loan_facility.currency (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-acc-cur:hasCurrency",
+      "resolved_iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasCurrency",
+      "status": "VERIFIED_EXACT_IRI",
+      "possible_candidates": [
+        "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasCurrency"
+      ]
+    },
+    {
+      "source": "fact_loan_facility.maturity_date (fibo_class)",
+      "declared_fibo": "fibo-loan-ln:MaturityDate",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "fact_loan_facility.maturity_date (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-agr-ctr:hasMaturityDate",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/hasMaturityDate"
+      ]
+    },
+    {
+      "source": "fact_loan_facility.margin_bps (fibo_class)",
+      "declared_fibo": "fibo-loan-ln:LoanInterestRate",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "fact_loan_facility.margin_bps (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-acc-cur:hasRateValue",
+      "resolved_iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasRateValue",
+      "status": "VERIFIED_EXACT_IRI",
+      "possible_candidates": [
+        "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasRateValue"
+      ]
+    },
+    {
+      "source": "dim_counterparty.party_id (fibo_class)",
+      "declared_fibo": "fibo-be-le-lp:LegalEntity",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "dim_counterparty.party_id (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-rel-rel:hasIdentity",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "dim_counterparty.legal_name (fibo_class)",
+      "declared_fibo": "fibo-be-le-lp:LegalEntity",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "dim_counterparty.legal_name (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-aap-agt:hasLegalName",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": [
+        "https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/hasLegalName"
+      ]
+    },
+    {
+      "source": "dim_counterparty.nace_code (fibo_class)",
+      "declared_fibo": "fibo-be-le-lei:EconomicSector",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "dim_counterparty.nace_code (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-rel-rel:classifies",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "fact_covenant.compliance_status (fibo_class)",
+      "declared_fibo": "fibo-loan-ln:ComplianceStatus",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "fact_covenant.compliance_status (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-arr-rt:hasStatusValue",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "dim_counterparty.jurisdiction (fibo_class)",
+      "declared_fibo": "fibo-fnd-law-jur:Jurisdiction",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "dim_counterparty.jurisdiction (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-law-jur:hasJurisdiction",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "dim_counterparty.industry_sector (fibo_class)",
+      "declared_fibo": "fibo-be-le-lei:EconomicSector",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "dim_counterparty.industry_sector (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-rel-rel:classifies",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "dim_counterparty.credit_rating (fibo_class)",
+      "declared_fibo": "fibo-fnd-arr-rt:CreditRating",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditRatings/CreditRating"
+      ]
+    },
+    {
+      "source": "dim_counterparty.credit_rating (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-arr-rt:hasCreditRating",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "dim_counterparty.is_subsidiary_of (fibo_class)",
+      "declared_fibo": "fibo-be-oac-cctl:hasControllingParty",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": [
+        "https://spec.edmcouncil.org/fibo/ontology/FND/OwnershipAndControl/Control/hasControllingParty"
+      ]
+    },
+    {
+      "source": "dim_counterparty.is_subsidiary_of (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-rel-rel:isPartOf",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "dim_counterparty.lei_code (fibo_class)",
+      "declared_fibo": "fibo-be-le-lei:LegalEntityIdentifier",
+      "resolved_iri": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/LegalEntityIdentifier",
+      "status": "VERIFIED_EXACT_IRI",
+      "possible_candidates": [
+        "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/LegalEntityIdentifier"
+      ]
+    },
+    {
+      "source": "dim_counterparty.lei_code (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-rel-rel:hasIdentity",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "dim_counterparty.entity_type (fibo_class)",
+      "declared_fibo": "fibo-be-le-lp:LegalEntity",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "dim_counterparty.entity_type (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-rel-rel:classifies",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "fact_covenant.covenant_id (fibo_class)",
+      "declared_fibo": "fibo-loan-ln:LoanCovenant",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "fact_covenant.covenant_id (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-rel-rel:hasIdentity",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "fact_covenant.facility_id (fibo_class)",
+      "declared_fibo": "fibo-loan-ln:CreditFacility",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": [
+        "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/CreditFacility"
+      ]
+    },
+    {
+      "source": "fact_covenant.facility_id (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-rel-rel:isConferredOn",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": [
+        "https://spec.edmcouncil.org/fibo/ontology/FND/Law/LegalCapacity/isConferredOn"
+      ]
+    },
+    {
+      "source": "fact_covenant.actual_tested_value (fibo_class)",
+      "declared_fibo": "fibo-fnd-qt-qtu:QuantityValue",
+      "resolved_iri": null,
+      "status": "UNRESOLVED",
+      "possible_candidates": []
+    },
+    {
+      "source": "fact_covenant.actual_tested_value (fibo_predicate)",
+      "declared_fibo": "fibo-fnd-acc-cur:hasRateValue",
+      "resolved_iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasRateValue",
+      "status": "VERIFIED_EXACT_IRI",
+      "possible_candidates": [
+        "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasRateValue"
+      ]
+    }
+  ],
+  "note": "Targeted declared OWL classes, properties and *direct* axioms only; not OWL import closure or reasoner."
+}

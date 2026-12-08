@@ -1,0 +1,18 @@
+{
+  "@context": {
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "meta": "https://banklab.example/ontology/metadata/",
+    "meas": "https://banklab.example/ontology/measures/"
+  },
+  "@graph": [
+    {
+      "@id": "https://banklab.example/demo/instance/FAC-DEMO-001",
+      "@type": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot",
+      "rdfs:label": "Synthetic facility exposure snapshot — demonstration only",
+      "https://banklab.example/ontology/metadata/sourceFixture": "SYNTHETIC_TEST_INSTANCE_NO_FINANCIAL_FACTS"
+    }
+  ]
+}

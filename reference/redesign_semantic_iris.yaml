@@ -1,0 +1,214 @@
+# Explicit draft local IRIs: only mapped to real Gold headers, never guessed from column names.
+# These definitions are not in Fluree until Stage 3 imports the JSON-LD graph.
+namespace: https://banklab.example/ontology/
+notes: Local IRIs are synthetic BankLab definitions and DRAFT. FIBO candidate links live in redesign_gold_annotations.yaml.
+  No FIBO equivalence or physical join is inferred.
+asset_terms:
+  gold.banklab_v2_credit_facilities:
+    iri: https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot
+    element_type: CLASS
+    label: Credit facility exposure snapshot
+    definition: Synthetic Gold record describing one credit facility and its observed exposure at a reporting snapshot.
+    semantic_tier: BUSINESS
+    rationale: BankLab-defined Gold record type, not asserted equivalent to a FIBO class.
+    status: DRAFT
+  gold.banklab_v2_exposure_by_currency:
+    iri: https://banklab.example/ontology/credit/ExposureByCurrencyAggregate
+    element_type: CLASS
+    label: Exposure by currency aggregate
+    definition: Synthetic Gold aggregate of facility commitments at reporting date, demo batch and original currency grain.
+    semantic_tier: BUSINESS
+    rationale: BankLab-defined Gold record type, not asserted equivalent to a FIBO class.
+    status: DRAFT
+field_terms:
+  gold.banklab_v2_credit_facilities.batch_id:
+    iri: https://banklab.example/ontology/core/hasFacilityDemoBatchIdentifier
+    element_type: DATATYPE_PROPERTY
+    label: Demo batch reference
+    definition: Identifies the isolated synthetic demonstration batch.
+    semantic_tier: TECHNICAL
+    rationale: Locally defined operational/provenance scalar; no industry-specific financial mapping is required for this
+      demonstration.
+    status: DRAFT
+  gold.banklab_v2_credit_facilities.source_record_id:
+    iri: https://banklab.example/ontology/core/hasFacilityProvenanceRecordIdentifier
+    element_type: DATATYPE_PROPERTY
+    label: Source record reference
+    definition: Key linking a Gold facility to its Bronze and Silver record.
+    semantic_tier: TECHNICAL
+    rationale: Locally defined operational/provenance scalar; no industry-specific financial mapping is required for this
+      demonstration.
+    status: DRAFT
+  gold.banklab_v2_credit_facilities.facility_id:
+    iri: https://banklab.example/ontology/credit/hasFacilityIdentifier
+    element_type: DATATYPE_PROPERTY
+    label: Facility identifier
+    definition: Identifier of the credit facility within a reporting snapshot.
+    semantic_tier: BUSINESS
+    rationale: Locally defined scalar attribute aligned to its Gold business definition; no FIBO equivalence is asserted.
+    status: DRAFT
+  gold.banklab_v2_credit_facilities.borrower_party_id:
+    iri: https://banklab.example/ontology/credit/hasBorrowerPartyIdentifier
+    element_type: DATATYPE_PROPERTY
+    label: Borrower party identifier
+    definition: Identifier of the counterparty recorded as borrower for this facility.
+    semantic_tier: BUSINESS
+    rationale: A literal identifier in Gold, not an OWL object-property link. An actual borrower/parent entity relationship
+      requires separately approved join metadata.
+    status: DRAFT
+  gold.banklab_v2_credit_facilities.borrower_name:
+    iri: https://banklab.example/ontology/credit/hasBorrowerLegalName
+    element_type: DATATYPE_PROPERTY
+    label: Borrower legal name
+    definition: Legal name of the counterparty recorded as borrower.
+    semantic_tier: BUSINESS
+    rationale: Locally defined scalar attribute aligned to its Gold business definition; no FIBO equivalence is asserted.
+    status: DRAFT
+  gold.banklab_v2_credit_facilities.borrower_sector:
+    iri: https://banklab.example/ontology/credit/hasBorrowerIndustrySector
+    element_type: DATATYPE_PROPERTY
+    label: Borrower industry sector
+    definition: Industry classification of the borrower.
+    semantic_tier: BUSINESS
+    rationale: Locally defined scalar attribute aligned to its Gold business definition; no FIBO equivalence is asserted.
+    status: DRAFT
+  gold.banklab_v2_credit_facilities.observed_parent_party_id:
+    iri: https://banklab.example/ontology/credit/hasObservedParentPartyIdentifier
+    element_type: DATATYPE_PROPERTY
+    label: Observed parent party identifier
+    definition: Counterparty parent link observed in source records; not certified ultimate group ownership.
+    semantic_tier: BUSINESS
+    rationale: A literal identifier in Gold, not an OWL object-property link. An actual borrower/parent entity relationship
+      requires separately approved join metadata.
+    status: DRAFT
+  gold.banklab_v2_credit_facilities.as_of_date:
+    iri: https://banklab.example/ontology/credit/hasFacilityReportingDate
+    element_type: DATATYPE_PROPERTY
+    label: Snapshot date
+    definition: Date at which lending exposure and FX rate are observed.
+    semantic_tier: BUSINESS
+    rationale: Locally defined scalar attribute aligned to its Gold business definition; no FIBO equivalence is asserted.
+    status: DRAFT
+  gold.banklab_v2_credit_facilities.currency:
+    iri: https://banklab.example/ontology/credit/hasFacilityCurrencyCode
+    element_type: DATATYPE_PROPERTY
+    label: Facility currency
+    definition: ISO-style currency code in which contractual amounts are recorded.
+    semantic_tier: BUSINESS
+    rationale: Locally defined scalar attribute aligned to its Gold business definition; no FIBO equivalence is asserted.
+    status: DRAFT
+  gold.banklab_v2_credit_facilities.commitment_amount:
+    iri: https://banklab.example/ontology/credit/hasContractualCommitmentAmount
+    element_type: DATATYPE_PROPERTY
+    label: Facility committed amount
+    definition: Contractual commitment recorded for a facility in its original currency; subject to approved measure scope
+      rules.
+    semantic_tier: BUSINESS
+    rationale: Defines the specific contractual commitment scalar in Gold. It is not automatically a credit-limit object,
+      and its FIBO monetary-amount link remains a proposal.
+    status: DRAFT
+  gold.banklab_v2_credit_facilities.drawn_amount:
+    iri: https://banklab.example/ontology/credit/hasDrawnPrincipalAmount
+    element_type: DATATYPE_PROPERTY
+    label: Facility drawn amount
+    definition: Drawn principal balance for a facility in its original currency at the snapshot.
+    semantic_tier: BUSINESS
+    rationale: Defines outstanding drawn principal as a Gold scalar. FIBO monetary-amount vocabulary is related but is not
+      yet approved as equivalent.
+    status: DRAFT
+  gold.banklab_v2_credit_facilities.undrawn_amount:
+    iri: https://banklab.example/ontology/credit/hasUndrawnFacilityAmount
+    element_type: DATATYPE_PROPERTY
+    label: Undrawn facility amount
+    definition: Amount not drawn under the facility in its original currency at the snapshot.
+    semantic_tier: DERIVED
+    rationale: Locally defined derived or aggregated Gold scalar with grain/lineage in the business metadata; approval of
+      calculation rules remains separate.
+    status: DRAFT
+  gold.banklab_v2_credit_facilities.margin_bps:
+    iri: https://banklab.example/ontology/credit/hasContractualMarginBasisPoints
+    element_type: DATATYPE_PROPERTY
+    label: Contractual margin
+    definition: Lending margin expressed in basis points.
+    semantic_tier: BUSINESS
+    rationale: Locally defined scalar attribute aligned to its Gold business definition; no FIBO equivalence is asserted.
+    status: DRAFT
+  gold.banklab_v2_credit_facilities.rate_to_gbp:
+    iri: https://banklab.example/ontology/credit/hasSnapshotFxRateToGBP
+    element_type: DATATYPE_PROPERTY
+    label: FX conversion rate to GBP
+    definition: Approved snapshot conversion rate into GBP (GBP = 1).
+    semantic_tier: DERIVED
+    rationale: Locally defined derived or aggregated Gold scalar with grain/lineage in the business metadata; approval of
+      calculation rules remains separate.
+    status: DRAFT
+  gold.banklab_v2_credit_facilities.commitment_gbp:
+    iri: https://banklab.example/ontology/credit/hasTranslatedCommitmentGBP
+    element_type: DATATYPE_PROPERTY
+    label: GBP translated commitment
+    definition: Facility commitment converted to GBP using the snapshot rate.
+    semantic_tier: DERIVED
+    rationale: Locally defined derived or aggregated Gold scalar with grain/lineage in the business metadata; approval of
+      calculation rules remains separate.
+    status: DRAFT
+  gold.banklab_v2_credit_facilities.drawn_gbp:
+    iri: https://banklab.example/ontology/credit/hasTranslatedDrawnPrincipalGBP
+    element_type: DATATYPE_PROPERTY
+    label: GBP translated drawn amount
+    definition: Facility drawn amount converted to GBP using the snapshot rate.
+    semantic_tier: DERIVED
+    rationale: Locally defined derived or aggregated Gold scalar with grain/lineage in the business metadata; approval of
+      calculation rules remains separate.
+    status: DRAFT
+  gold.banklab_v2_exposure_by_currency.batch_id:
+    iri: https://banklab.example/ontology/core/hasCurrencySummaryDemoBatchIdentifier
+    element_type: DATATYPE_PROPERTY
+    label: Demo batch reference
+    definition: The synthetic demonstration batch.
+    semantic_tier: TECHNICAL
+    rationale: Locally defined operational/provenance scalar; no industry-specific financial mapping is required for this
+      demonstration.
+    status: DRAFT
+  gold.banklab_v2_exposure_by_currency.as_of_date:
+    iri: https://banklab.example/ontology/credit/hasCurrencySummaryReportingDate
+    element_type: DATATYPE_PROPERTY
+    label: Snapshot date
+    definition: Exposure reporting date.
+    semantic_tier: BUSINESS
+    rationale: Locally defined scalar attribute aligned to its Gold business definition; no FIBO equivalence is asserted.
+    status: DRAFT
+  gold.banklab_v2_exposure_by_currency.currency:
+    iri: https://banklab.example/ontology/credit/hasSummaryOriginalCurrencyCode
+    element_type: DATATYPE_PROPERTY
+    label: Facility currency
+    definition: Original contractual currency of grouped facilities.
+    semantic_tier: BUSINESS
+    rationale: Locally defined scalar attribute aligned to its Gold business definition; no FIBO equivalence is asserted.
+    status: DRAFT
+  gold.banklab_v2_exposure_by_currency.facility_count:
+    iri: https://banklab.example/ontology/credit/hasFacilityCount
+    element_type: DATATYPE_PROPERTY
+    label: Facility count
+    definition: Number of detailed Gold facilities in the grouping.
+    semantic_tier: DERIVED
+    rationale: Locally defined derived or aggregated Gold scalar with grain/lineage in the business metadata; approval of
+      calculation rules remains separate.
+    status: DRAFT
+  gold.banklab_v2_exposure_by_currency.original_currency_commitment:
+    iri: https://banklab.example/ontology/credit/hasAggregatedCommitmentInOriginalCurrency
+    element_type: DATATYPE_PROPERTY
+    label: Original currency commitment
+    definition: Sum of commitments within a single original currency; not additive across currencies.
+    semantic_tier: DERIVED
+    rationale: Locally defined derived or aggregated Gold scalar with grain/lineage in the business metadata; approval of
+      calculation rules remains separate.
+    status: DRAFT
+  gold.banklab_v2_exposure_by_currency.total_commitment_gbp:
+    iri: https://banklab.example/ontology/credit/hasAggregatedCommitmentGBP
+    element_type: DATATYPE_PROPERTY
+    label: Total GBP commitment
+    definition: Aggregate of facility commitment values translated into GBP.
+    semantic_tier: DERIVED
+    rationale: Locally defined derived or aggregated Gold scalar with grain/lineage in the business metadata; approval of
+      calculation rules remains separate.
+    status: DRAFT

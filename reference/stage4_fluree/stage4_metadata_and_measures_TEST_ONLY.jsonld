@@ -1,0 +1,884 @@
+{
+  "@context": {
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "meta": "https://banklab.example/ontology/metadata/",
+    "meas": "https://banklab.example/ontology/measures/"
+  },
+  "@graph": [
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities",
+      "@type": "https://banklab.example/ontology/metadata/GoldDataset",
+      "rdfs:label": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/hasField": [
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/batch_id"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/source_record_id"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/facility_id"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/borrower_party_id"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/borrower_name"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/borrower_sector"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/observed_parent_party_id"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/as_of_date"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/currency"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/commitment_amount"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/drawn_amount"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/undrawn_amount"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/margin_bps"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/rate_to_gbp"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/commitment_gbp"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/drawn_gbp"
+        }
+      ]
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/as_of_date",
+      "@type": "https://banklab.example/ontology/metadata/GoldField",
+      "rdfs:label": "gold.banklab_v2_credit_facilities.as_of_date",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Date on which facility exposure and snapshot foreign exchange rates are observed.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/physicalColumn": "as_of_date",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "OBJECT_LINK_REQUIRES_DATE_NODE",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mapsToOntologyTerm": {
+        "@id": "https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/FinancialDates/hasAsOfDate"
+      },
+      "https://banklab.example/ontology/metadata/ontologySource": "FIBO",
+      "https://banklab.example/ontology/metadata/mappingStatus": "REFERENCE_ONLY_NOT_SEMANTICALLY_APPROVED",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-8c13a78c-916b-4518-b72e-ebf54b9c0a08"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/batch_id",
+      "@type": "https://banklab.example/ontology/metadata/GoldField",
+      "rdfs:label": "gold.banklab_v2_credit_facilities.batch_id",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Identifier of the isolated synthetic demonstration batch.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/physicalColumn": "batch_id",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "METADATA_ONLY",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mappingStatus": "TECHNICAL_METADATA_ONLY",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-5252dd19-e5d2-4cbf-a29e-f4d84a7ca43d"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/borrower_name",
+      "@type": "https://banklab.example/ontology/metadata/GoldField",
+      "rdfs:label": "gold.banklab_v2_credit_facilities.borrower_name",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Legal name of the counterparty recorded as borrower.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/physicalColumn": "borrower_name",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "DIRECT_ON_ENTITY_AFTER_RESOLUTION",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mapsToOntologyTerm": {
+        "@id": "https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/hasLegalName"
+      },
+      "https://banklab.example/ontology/metadata/ontologySource": "FIBO",
+      "https://banklab.example/ontology/metadata/mappingStatus": "REFERENCE_ONLY_NOT_SEMANTICALLY_APPROVED",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-5d9fc35f-6dc2-4982-bae8-c7d55ff16508"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/borrower_party_id",
+      "@type": "https://banklab.example/ontology/metadata/GoldField",
+      "rdfs:label": "gold.banklab_v2_credit_facilities.borrower_party_id",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Identifier of the counterparty recorded as borrower for the facility.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/physicalColumn": "borrower_party_id",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "DIRECT_LITERAL",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mapsToOntologyTerm": {
+        "@id": "https://banklab.example/ontology/credit/hasBorrowerPartyIdentifier"
+      },
+      "https://banklab.example/ontology/metadata/ontologySource": "BANKLAB",
+      "https://banklab.example/ontology/metadata/mappingStatus": "REFERENCE_ONLY_NOT_SEMANTICALLY_APPROVED",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-8b0ea56f-30cd-433a-8852-43349434b7f2"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/borrower_sector",
+      "@type": "https://banklab.example/ontology/metadata/GoldField",
+      "rdfs:label": "gold.banklab_v2_credit_facilities.borrower_sector",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Industry classification of the counterparty recorded as borrower.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/physicalColumn": "borrower_sector",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "DIRECT_LITERAL",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mapsToOntologyTerm": {
+        "@id": "https://banklab.example/ontology/credit/hasBorrowerIndustrySector"
+      },
+      "https://banklab.example/ontology/metadata/ontologySource": "BANKLAB",
+      "https://banklab.example/ontology/metadata/mappingStatus": "REFERENCE_ONLY_NOT_SEMANTICALLY_APPROVED",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-3dacd1a0-9112-4db3-8b23-78bf2a0c37aa"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/commitment_amount",
+      "@type": "https://banklab.example/ontology/metadata/GoldField",
+      "rdfs:label": "gold.banklab_v2_credit_facilities.commitment_amount",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Contractual commitment for a facility in its original currency, subject to measure rules.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/physicalColumn": "commitment_amount",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "DIRECT_LITERAL",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mapsToOntologyTerm": {
+        "@id": "https://banklab.example/ontology/credit/hasContractualCommitmentAmount"
+      },
+      "https://banklab.example/ontology/metadata/ontologySource": "BANKLAB",
+      "https://banklab.example/ontology/metadata/mappingStatus": "REFERENCE_ONLY_NOT_SEMANTICALLY_APPROVED",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-665d0732-4825-4f66-9f8d-adf03fcce9cf"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/commitment_gbp",
+      "@type": [
+        "https://banklab.example/ontology/metadata/GoldField",
+        "https://banklab.example/ontology/measures/GoldFieldReference"
+      ],
+      "rdfs:label": "gold.banklab_v2_credit_facilities.commitment_gbp",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Facility commitment translated into GBP using the snapshot FX rate.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/physicalColumn": "commitment_gbp",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "DIRECT_LITERAL",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mapsToOntologyTerm": {
+        "@id": "https://banklab.example/ontology/credit/hasTranslatedCommitmentGBP"
+      },
+      "https://banklab.example/ontology/metadata/ontologySource": "BANKLAB",
+      "https://banklab.example/ontology/metadata/mappingStatus": "REFERENCE_ONLY_NOT_SEMANTICALLY_APPROVED",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-c98b6f32-e228-496c-b9fa-270310fd99f6",
+      "rdfs:seeAlso": {
+        "@id": "https://banklab.example/ontology/credit/hasTranslatedCommitmentGBP"
+      },
+      "https://banklab.example/ontology/measures/stage2OntologyIRI": "https://banklab.example/ontology/credit/hasTranslatedCommitmentGBP",
+      "https://banklab.example/ontology/measures/goldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/measures/goldFieldId": "GOLD-ATTR-c98b6f32-e228-496c-b9fa-270310fd99f6"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/currency",
+      "@type": "https://banklab.example/ontology/metadata/GoldField",
+      "rdfs:label": "gold.banklab_v2_credit_facilities.currency",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Original contractual currency code of the facility.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/physicalColumn": "currency",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "DIRECT_LITERAL",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mapsToOntologyTerm": {
+        "@id": "https://banklab.example/ontology/credit/hasOriginalCurrencyCode"
+      },
+      "https://banklab.example/ontology/metadata/ontologySource": "BANKLAB",
+      "https://banklab.example/ontology/metadata/mappingStatus": "REFERENCE_ONLY_NOT_SEMANTICALLY_APPROVED",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-eaa88279-cf86-4217-a7d3-5621241bccbd"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/drawn_amount",
+      "@type": "https://banklab.example/ontology/metadata/GoldField",
+      "rdfs:label": "gold.banklab_v2_credit_facilities.drawn_amount",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Drawn principal balance for the facility in its original currency at the reporting snapshot.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/physicalColumn": "drawn_amount",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "DIRECT_LITERAL",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mapsToOntologyTerm": {
+        "@id": "https://banklab.example/ontology/credit/hasDrawnPrincipalAmount"
+      },
+      "https://banklab.example/ontology/metadata/ontologySource": "BANKLAB",
+      "https://banklab.example/ontology/metadata/mappingStatus": "REFERENCE_ONLY_NOT_SEMANTICALLY_APPROVED",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-c862c403-8b88-4d32-a91e-f3e45ca28537"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/drawn_gbp",
+      "@type": [
+        "https://banklab.example/ontology/metadata/GoldField",
+        "https://banklab.example/ontology/measures/GoldFieldReference"
+      ],
+      "rdfs:label": "gold.banklab_v2_credit_facilities.drawn_gbp",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Drawn principal translated into GBP using the snapshot FX rate.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/physicalColumn": "drawn_gbp",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "DIRECT_LITERAL",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mapsToOntologyTerm": {
+        "@id": "https://banklab.example/ontology/credit/hasTranslatedDrawnPrincipalGBP"
+      },
+      "https://banklab.example/ontology/metadata/ontologySource": "BANKLAB",
+      "https://banklab.example/ontology/metadata/mappingStatus": "REFERENCE_ONLY_NOT_SEMANTICALLY_APPROVED",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-4933ebfb-afbe-4a2e-894c-052a955109a1",
+      "rdfs:seeAlso": {
+        "@id": "https://banklab.example/ontology/credit/hasTranslatedDrawnPrincipalGBP"
+      },
+      "https://banklab.example/ontology/measures/stage2OntologyIRI": "https://banklab.example/ontology/credit/hasTranslatedDrawnPrincipalGBP",
+      "https://banklab.example/ontology/measures/goldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/measures/goldFieldId": "GOLD-ATTR-4933ebfb-afbe-4a2e-894c-052a955109a1"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/facility_id",
+      "@type": [
+        "https://banklab.example/ontology/metadata/GoldField",
+        "https://banklab.example/ontology/measures/GoldFieldReference"
+      ],
+      "rdfs:label": "gold.banklab_v2_credit_facilities.facility_id",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Identifier of the credit facility within a reporting snapshot.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/physicalColumn": "facility_id",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "DIRECT_LITERAL",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mapsToOntologyTerm": {
+        "@id": "https://banklab.example/ontology/credit/hasFacilityIdentifier"
+      },
+      "https://banklab.example/ontology/metadata/ontologySource": "BANKLAB",
+      "https://banklab.example/ontology/metadata/mappingStatus": "REFERENCE_ONLY_NOT_SEMANTICALLY_APPROVED",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-f06bcd42-0197-4132-b0e6-08a065194f0c",
+      "rdfs:seeAlso": {
+        "@id": "https://banklab.example/ontology/credit/hasFacilityIdentifier"
+      },
+      "https://banklab.example/ontology/measures/stage2OntologyIRI": "https://banklab.example/ontology/credit/hasFacilityIdentifier",
+      "https://banklab.example/ontology/measures/goldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/measures/goldFieldId": "GOLD-ATTR-f06bcd42-0197-4132-b0e6-08a065194f0c"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/margin_bps",
+      "@type": [
+        "https://banklab.example/ontology/metadata/GoldField",
+        "https://banklab.example/ontology/measures/GoldFieldReference"
+      ],
+      "rdfs:label": "gold.banklab_v2_credit_facilities.margin_bps",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Contractual lending spread expressed in basis points.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/physicalColumn": "margin_bps",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "DIRECT_LITERAL",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mapsToOntologyTerm": {
+        "@id": "https://banklab.example/ontology/credit/hasContractualMarginBasisPoints"
+      },
+      "https://banklab.example/ontology/metadata/ontologySource": "BANKLAB",
+      "https://banklab.example/ontology/metadata/mappingStatus": "REFERENCE_ONLY_NOT_SEMANTICALLY_APPROVED",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-b3e4d8f0-54e0-41d9-b472-ab2366a49873",
+      "rdfs:seeAlso": {
+        "@id": "https://banklab.example/ontology/credit/hasContractualMarginBasisPoints"
+      },
+      "https://banklab.example/ontology/measures/stage2OntologyIRI": "https://banklab.example/ontology/credit/hasContractualMarginBasisPoints",
+      "https://banklab.example/ontology/measures/goldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/measures/goldFieldId": "GOLD-ATTR-b3e4d8f0-54e0-41d9-b472-ab2366a49873"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/observed_parent_party_id",
+      "@type": "https://banklab.example/ontology/metadata/GoldField",
+      "rdfs:label": "gold.banklab_v2_credit_facilities.observed_parent_party_id",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Observed parent identifier for the borrower; not a legally certified ultimate-parent relationship.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/physicalColumn": "observed_parent_party_id",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "DIRECT_LITERAL",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mapsToOntologyTerm": {
+        "@id": "https://banklab.example/ontology/credit/hasObservedParentPartyIdentifier"
+      },
+      "https://banklab.example/ontology/metadata/ontologySource": "BANKLAB",
+      "https://banklab.example/ontology/metadata/mappingStatus": "REFERENCE_ONLY_NOT_SEMANTICALLY_APPROVED",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-6acbf404-32f0-452f-a0ba-1791e40db373"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/rate_to_gbp",
+      "@type": "https://banklab.example/ontology/metadata/GoldField",
+      "rdfs:label": "gold.banklab_v2_credit_facilities.rate_to_gbp",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Snapshot conversion rate to GBP, with GBP-to-GBP rate equal to 1.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/physicalColumn": "rate_to_gbp",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "DIRECT_ON_FX_QUOTE_AFTER_RESOLUTION",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mapsToOntologyTerm": {
+        "@id": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasRateValue"
+      },
+      "https://banklab.example/ontology/metadata/ontologySource": "FIBO",
+      "https://banklab.example/ontology/metadata/mappingStatus": "REFERENCE_ONLY_NOT_SEMANTICALLY_APPROVED",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-b6d1ff69-d6b9-4d7a-9522-1934dc707f8a"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/source_record_id",
+      "@type": "https://banklab.example/ontology/metadata/GoldField",
+      "rdfs:label": "gold.banklab_v2_credit_facilities.source_record_id",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Provenance key linking this Gold facility record to the Stage 1 Bronze and Silver record.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/physicalColumn": "source_record_id",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "METADATA_ONLY",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mappingStatus": "TECHNICAL_METADATA_ONLY",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-fecdd50d-b0cb-46a3-9a5e-de629b8cf76e"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/undrawn_amount",
+      "@type": "https://banklab.example/ontology/metadata/GoldField",
+      "rdfs:label": "gold.banklab_v2_credit_facilities.undrawn_amount",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Undrawn facility balance in the original currency at the reporting snapshot.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/physicalColumn": "undrawn_amount",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "DIRECT_LITERAL",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mapsToOntologyTerm": {
+        "@id": "https://banklab.example/ontology/credit/hasUndrawnCommitmentAmount"
+      },
+      "https://banklab.example/ontology/metadata/ontologySource": "BANKLAB",
+      "https://banklab.example/ontology/metadata/mappingStatus": "REFERENCE_ONLY_NOT_SEMANTICALLY_APPROVED",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-b9b3581d-869c-42be-947a-2bd426ba2183"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_exposure_by_currency",
+      "@type": "https://banklab.example/ontology/metadata/GoldDataset",
+      "rdfs:label": "gold.banklab_v2_exposure_by_currency",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_exposure_by_currency",
+      "https://banklab.example/ontology/metadata/hasField": [
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_exposure_by_currency/batch_id"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_exposure_by_currency/as_of_date"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_exposure_by_currency/currency"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_exposure_by_currency/facility_count"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_exposure_by_currency/original_currency_commitment"
+        },
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_exposure_by_currency/total_commitment_gbp"
+        }
+      ]
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_exposure_by_currency/as_of_date",
+      "@type": "https://banklab.example/ontology/metadata/GoldField",
+      "rdfs:label": "gold.banklab_v2_exposure_by_currency.as_of_date",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_exposure_by_currency"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Reporting snapshot date for the currency aggregate.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_exposure_by_currency",
+      "https://banklab.example/ontology/metadata/physicalColumn": "as_of_date",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "OBJECT_LINK_REQUIRES_DATE_NODE",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mapsToOntologyTerm": {
+        "@id": "https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/FinancialDates/hasAsOfDate"
+      },
+      "https://banklab.example/ontology/metadata/ontologySource": "FIBO",
+      "https://banklab.example/ontology/metadata/mappingStatus": "REFERENCE_ONLY_NOT_SEMANTICALLY_APPROVED",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-e210d222-a310-463c-8412-0ec0201d776e",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-0f87b2df-2c93-4765-8040-8e684ec5c543"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_exposure_by_currency/batch_id",
+      "@type": "https://banklab.example/ontology/metadata/GoldField",
+      "rdfs:label": "gold.banklab_v2_exposure_by_currency.batch_id",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_exposure_by_currency"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Synthetic demonstration batch identifier for the currency aggregate.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_exposure_by_currency",
+      "https://banklab.example/ontology/metadata/physicalColumn": "batch_id",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "METADATA_ONLY",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mappingStatus": "TECHNICAL_METADATA_ONLY",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-e210d222-a310-463c-8412-0ec0201d776e",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-dc699a62-f508-4010-8c67-c6ad70d35305"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_exposure_by_currency/currency",
+      "@type": "https://banklab.example/ontology/metadata/GoldField",
+      "rdfs:label": "gold.banklab_v2_exposure_by_currency.currency",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_exposure_by_currency"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Original currency code of the grouped facilities.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_exposure_by_currency",
+      "https://banklab.example/ontology/metadata/physicalColumn": "currency",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "DIRECT_LITERAL",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mapsToOntologyTerm": {
+        "@id": "https://banklab.example/ontology/credit/hasOriginalCurrencyCode"
+      },
+      "https://banklab.example/ontology/metadata/ontologySource": "BANKLAB",
+      "https://banklab.example/ontology/metadata/mappingStatus": "REFERENCE_ONLY_NOT_SEMANTICALLY_APPROVED",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-e210d222-a310-463c-8412-0ec0201d776e",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-78809617-6552-418a-8398-8da2ba762454"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_exposure_by_currency/facility_count",
+      "@type": "https://banklab.example/ontology/metadata/GoldField",
+      "rdfs:label": "gold.banklab_v2_exposure_by_currency.facility_count",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_exposure_by_currency"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Number of detailed facility rows in the original-currency group.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_exposure_by_currency",
+      "https://banklab.example/ontology/metadata/physicalColumn": "facility_count",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "DIRECT_LITERAL",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mapsToOntologyTerm": {
+        "@id": "https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/FinancialDates/hasCount"
+      },
+      "https://banklab.example/ontology/metadata/ontologySource": "FIBO",
+      "https://banklab.example/ontology/metadata/mappingStatus": "REFERENCE_ONLY_NOT_SEMANTICALLY_APPROVED",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-e210d222-a310-463c-8412-0ec0201d776e",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-331accae-d5c8-44bd-a081-200fd2db60c2"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_exposure_by_currency/original_currency_commitment",
+      "@type": "https://banklab.example/ontology/metadata/GoldField",
+      "rdfs:label": "gold.banklab_v2_exposure_by_currency.original_currency_commitment",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_exposure_by_currency"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Sum of commitments in one original currency; not additive between currencies.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_exposure_by_currency",
+      "https://banklab.example/ontology/metadata/physicalColumn": "original_currency_commitment",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "DIRECT_LITERAL",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mapsToOntologyTerm": {
+        "@id": "https://banklab.example/ontology/credit/hasAggregatedOriginalCurrencyCommitment"
+      },
+      "https://banklab.example/ontology/metadata/ontologySource": "BANKLAB",
+      "https://banklab.example/ontology/metadata/mappingStatus": "REFERENCE_ONLY_NOT_SEMANTICALLY_APPROVED",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-e210d222-a310-463c-8412-0ec0201d776e",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-fc408afe-a035-4656-a869-2a79503ce651"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_exposure_by_currency/total_commitment_gbp",
+      "@type": "https://banklab.example/ontology/metadata/GoldField",
+      "rdfs:label": "gold.banklab_v2_exposure_by_currency.total_commitment_gbp",
+      "https://banklab.example/ontology/metadata/fieldInDataset": {
+        "@id": "https://banklab.example/catalogue/gold/banklab_v2_exposure_by_currency"
+      },
+      "https://banklab.example/ontology/metadata/businessDefinition": "Sum of GBP-translated facility commitments within the group.",
+      "https://banklab.example/ontology/metadata/physicalDataset": "gold.banklab_v2_exposure_by_currency",
+      "https://banklab.example/ontology/metadata/physicalColumn": "total_commitment_gbp",
+      "https://banklab.example/ontology/metadata/sourceContract": "banklab-stage2-fibo-first-v3.1",
+      "https://banklab.example/ontology/metadata/mappingMechanism": "DIRECT_LITERAL",
+      "https://banklab.example/ontology/metadata/agentExecutionAuthorized": false,
+      "https://banklab.example/ontology/metadata/mapsToOntologyTerm": {
+        "@id": "https://banklab.example/ontology/credit/hasAggregatedCommitmentGBP"
+      },
+      "https://banklab.example/ontology/metadata/ontologySource": "BANKLAB",
+      "https://banklab.example/ontology/metadata/mappingStatus": "REFERENCE_ONLY_NOT_SEMANTICALLY_APPROVED",
+      "https://banklab.example/ontology/metadata/stableGoldAssetId": "GOLD-DS-e210d222-a310-463c-8412-0ec0201d776e",
+      "https://banklab.example/ontology/metadata/stableGoldFieldId": "GOLD-ATTR-1bca1bfe-a63c-40a4-89b0-07f9b1079074"
+    },
+    {
+      "@id": "https://banklab.example/measure-definition/M01/v1",
+      "@type": "https://banklab.example/ontology/measures/GovernedMeasureDefinition",
+      "rdfs:label": "Committed Exposure GBP definition",
+      "rdfs:comment": "Sum of contractual committed facility amounts translated into GBP for the selected reporting population.",
+      "https://banklab.example/ontology/measures/usesGoldField": [
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/commitment_gbp"
+        }
+      ]
+    },
+    {
+      "@id": "https://banklab.example/measure-definition/M02/v1",
+      "@type": "https://banklab.example/ontology/measures/GovernedMeasureDefinition",
+      "rdfs:label": "Drawn Exposure GBP definition",
+      "rdfs:comment": "Sum of drawn facility principal translated into GBP for the selected reporting population.",
+      "https://banklab.example/ontology/measures/usesGoldField": [
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/drawn_gbp"
+        }
+      ]
+    },
+    {
+      "@id": "https://banklab.example/measure-definition/M03/v1",
+      "@type": "https://banklab.example/ontology/measures/GovernedMeasureDefinition",
+      "rdfs:label": "Undrawn Exposure GBP definition",
+      "rdfs:comment": "The difference between committed and drawn GBP exposure for the identical facility population, batch and reporting date.",
+      "https://banklab.example/ontology/measures/dependsOnMeasure": [
+        {
+          "@id": "https://banklab.example/measure-definition/M01/v1"
+        },
+        {
+          "@id": "https://banklab.example/measure-definition/M02/v1"
+        }
+      ],
+      "https://banklab.example/ontology/measures/dependsOnMeasureIRI": [
+        {
+          "@id": "https://banklab.example/measure/committed-exposure-gbp"
+        },
+        {
+          "@id": "https://banklab.example/measure/drawn-exposure-gbp"
+        }
+      ]
+    },
+    {
+      "@id": "https://banklab.example/measure-definition/M04/v1",
+      "@type": "https://banklab.example/ontology/measures/GovernedMeasureDefinition",
+      "rdfs:label": "Facility Count definition",
+      "rdfs:comment": "Number of distinct validated facility identifiers in one selected reporting batch and snapshot.",
+      "https://banklab.example/ontology/measures/usesGoldField": [
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/facility_id"
+        }
+      ]
+    },
+    {
+      "@id": "https://banklab.example/measure-definition/M05/v1",
+      "@type": "https://banklab.example/ontology/measures/GovernedMeasureDefinition",
+      "rdfs:label": "Average Facility Margin definition",
+      "rdfs:comment": "Unweighted arithmetic mean of contractual margin basis points across facilities with a non-null margin in the selected reporting population.",
+      "https://banklab.example/ontology/measures/usesGoldField": [
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/margin_bps"
+        }
+      ]
+    },
+    {
+      "@id": "https://banklab.example/measure/average-facility-margin",
+      "@type": "https://banklab.example/ontology/measures/AverageFacilityMargin",
+      "rdfs:label": "Average Facility Margin",
+      "https://banklab.example/ontology/measures/hasGovernedDefinition": {
+        "@id": "https://banklab.example/measure-definition/M05/v1"
+      }
+    },
+    {
+      "@id": "https://banklab.example/measure/committed-exposure-gbp",
+      "@type": "https://banklab.example/ontology/measures/CommittedExposure",
+      "rdfs:label": "Committed Exposure GBP",
+      "https://banklab.example/ontology/measures/hasGovernedDefinition": {
+        "@id": "https://banklab.example/measure-definition/M01/v1"
+      }
+    },
+    {
+      "@id": "https://banklab.example/measure/drawn-exposure-gbp",
+      "@type": "https://banklab.example/ontology/measures/DrawnExposure",
+      "rdfs:label": "Drawn Exposure GBP",
+      "https://banklab.example/ontology/measures/hasGovernedDefinition": {
+        "@id": "https://banklab.example/measure-definition/M02/v1"
+      }
+    },
+    {
+      "@id": "https://banklab.example/measure/facility-count",
+      "@type": "https://banklab.example/ontology/measures/FacilityCount",
+      "rdfs:label": "Facility Count",
+      "https://banklab.example/ontology/measures/hasGovernedDefinition": {
+        "@id": "https://banklab.example/measure-definition/M04/v1"
+      }
+    },
+    {
+      "@id": "https://banklab.example/measure/undrawn-exposure-gbp",
+      "@type": "https://banklab.example/ontology/measures/UndrawnExposure",
+      "rdfs:label": "Undrawn Exposure GBP",
+      "https://banklab.example/ontology/measures/hasGovernedDefinition": {
+        "@id": "https://banklab.example/measure-definition/M03/v1"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/AverageFacilityMargin",
+      "@type": "owl:Class",
+      "rdfs:label": "Average Facility Margin",
+      "rdfs:subClassOf": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureConcept"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/CommittedExposure",
+      "@type": "owl:Class",
+      "rdfs:label": "Committed Exposure GBP",
+      "rdfs:subClassOf": {
+        "@id": "https://banklab.example/ontology/measures/Exposure"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/DrawnExposure",
+      "@type": "owl:Class",
+      "rdfs:label": "Drawn Exposure GBP",
+      "rdfs:subClassOf": {
+        "@id": "https://banklab.example/ontology/measures/Exposure"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/Exposure",
+      "@type": "owl:Class",
+      "rdfs:label": "Exposure",
+      "rdfs:subClassOf": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureConcept"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/FacilityCount",
+      "@type": "owl:Class",
+      "rdfs:label": "Facility Count",
+      "rdfs:subClassOf": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureConcept"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/GoldFieldReference",
+      "@type": "owl:Class"
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/GovernedMeasureConcept",
+      "@type": "owl:Class",
+      "rdfs:label": "Governed Measure Concept"
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/GovernedMeasureDefinition",
+      "@type": "owl:Class"
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/UndrawnExposure",
+      "@type": "owl:Class",
+      "rdfs:label": "Undrawn Exposure GBP",
+      "rdfs:subClassOf": {
+        "@id": "https://banklab.example/ontology/measures/Exposure"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/dependsOnMeasure",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureDefinition"
+      },
+      "rdfs:range": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureDefinition"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/dependsOnMeasureIRI",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureDefinition"
+      },
+      "rdfs:range": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureConcept"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/hasGovernedDefinition",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureConcept"
+      },
+      "rdfs:range": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureDefinition"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/usesGoldField",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureDefinition"
+      },
+      "rdfs:range": {
+        "@id": "https://banklab.example/ontology/measures/GoldFieldReference"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/metadata/GoldDataset",
+      "@type": "owl:Class"
+    },
+    {
+      "@id": "https://banklab.example/ontology/metadata/GoldField",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": {
+        "@id": "https://banklab.example/ontology/measures/GoldFieldReference"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/metadata/RelationshipDescriptor",
+      "@type": "owl:Class"
+    },
+    {
+      "@id": "https://banklab.example/ontology/metadata/fieldInDataset",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/metadata/GoldField"
+      },
+      "rdfs:range": {
+        "@id": "https://banklab.example/ontology/metadata/GoldDataset"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/metadata/hasField",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/metadata/GoldDataset"
+      },
+      "rdfs:range": {
+        "@id": "https://banklab.example/ontology/metadata/GoldField"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/metadata/mapsToOntologyTerm",
+      "@type": "owl:ObjectProperty"
+    },
+    {
+      "@id": "https://banklab.example/ontology/metadata/proposedObjectProperty",
+      "@type": "owl:ObjectProperty"
+    },
+    {
+      "@id": "https://banklab.example/ontology/metadata/relationship/1",
+      "@type": "https://banklab.example/ontology/metadata/RelationshipDescriptor",
+      "rdfs:label": "Facility snapshot -> borrowing party",
+      "https://banklab.example/ontology/metadata/sourceGoldDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/targetGoldDataset": "NOT YET PUBLISHED (counterparties only in Silver)",
+      "https://banklab.example/ontology/metadata/relationshipStatus": "BLOCKED_GOLD_TARGET_MISSING",
+      "https://banklab.example/ontology/metadata/joinEvidence": "Existing Gold view uses silver.dim_counterparty.party_id = silver.banklab_v2_facility_validated.borrower_party_id",
+      "https://banklab.example/ontology/metadata/relationshipMeaning": "Do not assert a governed Gold-to-Gold join or borrower-role semantics until Gold counterparty asset and identifier scheme are approved.",
+      "https://banklab.example/ontology/metadata/traversalPermitted": false,
+      "https://banklab.example/ontology/metadata/proposedObjectProperty": {
+        "@id": "https://banklab.example/ontology/credit/hasBorrowerCounterparty"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/metadata/relationship/2",
+      "@type": "https://banklab.example/ontology/metadata/RelationshipDescriptor",
+      "rdfs:label": "Borrower -> observed parent",
+      "https://banklab.example/ontology/metadata/sourceGoldDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/targetGoldDataset": "NOT YET PUBLISHED (counterparties only in Silver)",
+      "https://banklab.example/ontology/metadata/relationshipStatus": "BLOCKED_GOLD_TARGET_MISSING",
+      "https://banklab.example/ontology/metadata/joinEvidence": "Value projected from silver.dim_counterparty.is_subsidiary_of; physical hierarchy lives in Silver",
+      "https://banklab.example/ontology/metadata/relationshipMeaning": "Observed parent edge is not certified legal ownership; no transitive/inverse/ultimate-parent inference.",
+      "https://banklab.example/ontology/metadata/traversalPermitted": false,
+      "https://banklab.example/ontology/metadata/proposedObjectProperty": {
+        "@id": "https://banklab.example/ontology/credit/hasObservedParentCounterparty"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/metadata/relationship/3",
+      "@type": "https://banklab.example/ontology/metadata/RelationshipDescriptor",
+      "rdfs:label": "Facility snapshot -> FX quote",
+      "https://banklab.example/ontology/metadata/sourceGoldDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/targetGoldDataset": "NOT YET PUBLISHED (FX reference only in Silver)",
+      "https://banklab.example/ontology/metadata/relationshipStatus": "BLOCKED_GOLD_TARGET_MISSING",
+      "https://banklab.example/ontology/metadata/joinEvidence": "LEFT JOIN silver.ref_fx_rates ON from_ccy=currency AND to_ccy='GBP' AND as_of_date=snapshot; GBP rate=1",
+      "https://banklab.example/ontology/metadata/relationshipMeaning": "Need quote date, source-target orientation and uniqueness. Do not assume FIBO base/dealt direction equals source->GBP.",
+      "https://banklab.example/ontology/metadata/traversalPermitted": false,
+      "https://banklab.example/ontology/metadata/proposedObjectProperty": {
+        "@id": "https://banklab.example/ontology/credit/usesSnapshotFXQuote"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/metadata/relationship/4",
+      "@type": "https://banklab.example/ontology/metadata/RelationshipDescriptor",
+      "rdfs:label": "Facility detail -> currency aggregate",
+      "https://banklab.example/ontology/metadata/sourceGoldDataset": "gold.banklab_v2_credit_facilities",
+      "https://banklab.example/ontology/metadata/targetGoldDataset": "gold.banklab_v2_exposure_by_currency",
+      "https://banklab.example/ontology/metadata/relationshipStatus": "AVAILABLE_LINEAGE_NOT_OBJECT_PROPERTY",
+      "https://banklab.example/ontology/metadata/joinEvidence": "GROUP BY batch_id, as_of_date, currency; SUM(commitment_amount); SUM(commitment_gbp)",
+      "https://banklab.example/ontology/metadata/relationshipMeaning": "Aggregate is group-level row; do not interpret it as an individual facility or double count detail and summary.",
+      "https://banklab.example/ontology/metadata/traversalPermitted": false,
+      "https://banklab.example/ontology/metadata/proposedObjectPropertyNote": "NONE: aggregation lineage, not borrower or facility object edge"
+    }
+  ]
+}

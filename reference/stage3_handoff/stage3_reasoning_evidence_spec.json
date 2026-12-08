@@ -1,0 +1,55 @@
+{
+  "experiment_id": "BL-REASONING-CLASS-001",
+  "state": "NOT_EXECUTED",
+  "dataset": "isolated_synthetic_test_ABox",
+  "requires_fluree_version_probe": true,
+  "asserted_fact": {
+    "subject": "https://banklab.example/test/facility-snapshot-001",
+    "predicate": "rdf:type",
+    "object": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+  },
+  "selected_axiom": {
+    "subject": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot",
+    "predicate": "rdfs:subClassOf",
+    "object": "https://banklab.example/ontology/credit/GoldReportingRecord"
+  },
+  "expected_inferred_fact": {
+    "subject": "https://banklab.example/test/facility-snapshot-001",
+    "predicate": "rdf:type",
+    "object": "https://banklab.example/ontology/credit/GoldReportingRecord"
+  },
+  "negative_assertion_check": "Do not store the expected inferred triple in ABox",
+  "control_design": {
+    "same_ledger_and_identity": true,
+    "reasoning_off": "version-specific setting to be verified; v4.2 documented mode none",
+    "reasoning_on": "version-specific setting to be verified; v4.2 documented mode rdfs",
+    "must_observe_new_result_with_reasoning": true
+  },
+  "evidence_record_schema": {
+    "experiment_id": "string",
+    "timestamp_utc": "ISO8601",
+    "ledger_identity": "string",
+    "fluree_version": "string",
+    "query_shape": "JSON object",
+    "reasoning_setting": "string",
+    "policy_identity": "string",
+    "query_result": "JSON result",
+    "raw_response_hash": "sha256",
+    "asserted_fact_verified": "boolean",
+    "inferred_fact_absent_when_off": "boolean",
+    "inferred_fact_present_when_on": "boolean",
+    "supporting_axiom_queried": "boolean",
+    "source_axiom_iri": "string",
+    "gold_reference_ids": "array of asset_id + field_id",
+    "latency_ms": "number",
+    "diagnostics": "string"
+  },
+  "interpretation": "A changed query result is evidence consistent with inference; verify the class axiom separately. It is not a Fluree-native proof trace.",
+  "security_check": "Test policy identity and derived-fact visibility; reasoning may expose newly inferred statements. No sensitive data in the fixture.",
+  "further_trials": [
+    "OWL type inference from rdfs:domain using a separate local object-property assertion, after version verification",
+    "Query superclass/subproperty hierarchies and compare against no-reasoning mode",
+    "Agent discovery difference on identical Gold question sets, using only approved mapping paths"
+  ],
+  "financial_calculation_boundary": "PostgreSQL Gold only; no exposure aggregation in Fluree"
+}

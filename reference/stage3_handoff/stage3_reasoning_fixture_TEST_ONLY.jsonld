@@ -1,0 +1,12 @@
+{
+  "@context": {
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "banklab": "https://banklab.example/ontology/credit/"
+  },
+  "@graph": [
+    {
+      "@id": "https://banklab.example/test/facility-snapshot-001",
+      "@type": "https://banklab.example/ontology/credit/CreditFacilityExposureSnapshot"
+    }
+  ]
+}

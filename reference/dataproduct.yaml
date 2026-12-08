@@ -1,0 +1,40 @@
+# Historical illustrative data-product contract. SLA, classification, regulatory and
+# quality-attestation fields are simulated examples, not actual service commitments
+# or evidence of regulatory compliance. The contact address is not a mailbox.
+data_product:
+  product_id: "DP-CIB-CREDIT-RISK-001"
+  name: "Wholesale Credit Risk & Loan Facilities"
+  version: "1.0.0"
+  domain: "Corporate & Investment Banking (CIB)"
+  owner: "Credit Risk Portfolio Governance"
+  contact_email: "credit-risk-stewards@banklab.example"
+  classification: "Synthetic demonstration only"
+  regulatory_scope:
+    regulation: "BCBS 239 (Risk Data Aggregation & Risk Reporting)"
+    critical_data_elements_count: 14
+    gdpr_status: "Pseudonymized Corporate Counterparties (Non-PII)"
+
+  slas:
+    freshness: "T+1 Daily Snapshot"
+    availability: "99.9%"
+    data_quality_threshold: "100% Pass Rate on Critical Asserts"
+
+  interfaces:
+    sql_relational:
+      host: "localhost"
+      port: 5432
+      database: "bank_datalab"
+      schemas: ["silver", "gold"]
+    semantic_knowledge_graph:
+      engine: "Fluree Ledger"
+      host: "localhost"
+      port: 8090
+      ledger: "bank/cib"
+      ontology_standard: "EDMC FIBO 2.0"
+
+  quality_attestation:
+    framework: "Great Expectations"
+    last_validation_run: "2026-09-30"
+    status: "CERTIFIED_PASS"
+    rules_evaluated: 8
+    rules_passed: 8

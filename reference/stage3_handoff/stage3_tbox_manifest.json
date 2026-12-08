@@ -1,0 +1,112 @@
+{
+  "artifact_type": "STAGE3_TEST_CANDIDATE_NOT_DEPLOYED",
+  "source": "reference/stage2_fibo_first_ontology_v31.json",
+  "source_sha256": "d359b5c7ff4a73a4a252f7de4253cd1bb22f5852979cde45db40136119c5bf65",
+  "local_term_count": 20,
+  "selected_axiom_count": 34,
+  "withheld_axioms": 8,
+  "rejected_axioms": 4,
+  "fibo_iri_dependencies": [
+    "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/ExchangeRate"
+  ],
+  "five_mapped_fibo_property_references": [
+    {
+      "dataset": "gold.banklab_v2_credit_facilities",
+      "column": "borrower_name",
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/hasLegalName",
+      "projection_mechanism": "DIRECT_ON_ENTITY_AFTER_RESOLUTION",
+      "source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/Relations/Relations.rdf"
+    },
+    {
+      "dataset": "gold.banklab_v2_credit_facilities",
+      "column": "as_of_date",
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/FinancialDates/hasAsOfDate",
+      "projection_mechanism": "OBJECT_LINK_REQUIRES_DATE_NODE",
+      "source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/DatesAndTimes/FinancialDates.rdf"
+    },
+    {
+      "dataset": "gold.banklab_v2_credit_facilities",
+      "column": "rate_to_gbp",
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasRateValue",
+      "projection_mechanism": "DIRECT_ON_FX_QUOTE_AFTER_RESOLUTION",
+      "source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/Accounting/CurrencyAmount.rdf"
+    },
+    {
+      "dataset": "gold.banklab_v2_exposure_by_currency",
+      "column": "as_of_date",
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/FinancialDates/hasAsOfDate",
+      "projection_mechanism": "OBJECT_LINK_REQUIRES_DATE_NODE",
+      "source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/DatesAndTimes/FinancialDates.rdf"
+    },
+    {
+      "dataset": "gold.banklab_v2_exposure_by_currency",
+      "column": "facility_count",
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/FinancialDates/hasCount",
+      "projection_mechanism": "DIRECT_LITERAL",
+      "source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/DatesAndTimes/FinancialDates.rdf"
+    }
+  ],
+  "fibo_source_evidence_inventory": [
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/BorrowerIdentifier",
+      "name": "BorrowerIdentifier",
+      "source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FBC/DebtAndEquities/Debt.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/CurrencyIdentifier",
+      "name": "CurrencyIdentifier",
+      "source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/Accounting/CurrencyAmount.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/hasLegalName",
+      "name": "hasLegalName",
+      "source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/Relations/Relations.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/FinancialDates/hasAsOfDate",
+      "name": "hasAsOfDate",
+      "source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/DatesAndTimes/FinancialDates.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasAmount",
+      "name": "hasAmount",
+      "source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/Accounting/CurrencyAmount.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasRateValue",
+      "name": "hasRateValue",
+      "source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/Accounting/CurrencyAmount.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/FinancialDates/hasCount",
+      "name": "hasCount",
+      "source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/DatesAndTimes/FinancialDates.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/ExchangeRate",
+      "name": "ExchangeRate",
+      "source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/Accounting/CurrencyAmount.rdf"
+    },
+    {
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasCurrency",
+      "name": "hasCurrency",
+      "source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/Accounting/CurrencyAmount.rdf"
+    }
+  ],
+  "fibo_schema_loaded_into_test_ledger": false,
+  "fibo_version_from_source": "master_2026Q3",
+  "required_before_fluree_load": [
+    "Inspect installed Fluree version/reasoning configuration",
+    "Verify FIBO dependency modules and imported Commons ontology closure",
+    "Use isolated test ledger; compare same query with reasoning disabled/enabled",
+    "Review selected BankLab class/property axioms for intended inference",
+    "Do not assert observed-parent transitivity or FIBO equivalence"
+  ],
+  "not_included": [
+    "FIBO source modules",
+    "Gold financial facts",
+    "instance data",
+    "SHACL validation rules",
+    "candidate/rejected axioms"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "catalogue_id": "banklab-governed-semantic-relationship-catalogue",
+  "version": "0.8.0",
+  "status": "POC_REGISTERED_NOT_LEGALLY_CERTIFIED",
+  "meaning_policy": "Physical join declarations are locally governed sandbox mappings, not inferred FIBO equivalences. FIBO RELATED references have no join authority.",
+  "relationships": [
+    {
+      "id": "rel-party-observed-parent-v1",
+      "relationship_kind": "PARENT_REFERENCE",
+      "source_dataset": "silver.dim_counterparty",
+      "source_field": "is_subsidiary_of",
+      "target_dataset": "silver.dim_counterparty",
+      "target_field": "party_id",
+      "display_field": "legal_name",
+      "business_definition": "The observed parent counterparty identifier of a child party. This is a synthetic reference, not legally certified control or effective-dated ownership.",
+      "semantic_role": "observed_parent_party_identifier",
+      "local_ontology_iri": "https://banklab.example/ontology/credit/hasObservedParentPartyIdentifier",
+      "mapping_status": "POC_VERIFIED_PHYSICAL_MAPPING",
+      "reference_kind": "SELF_REFERENCE",
+      "cardinality": "MANY_TO_ONE",
+      "fibo_candidate_iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/hasControllingParty",
+      "fibo_mapping_status": "RELATED_ONLY_NOT_EQUIVALENT",
+      "source_evidence": "Stage 2 Gold observed-parent semantic label; independently checked against Silver physical schema"
+    },
+    {
+      "id": "rel-gold-facility-borrower-v1",
+      "relationship_kind": "BORROWER_REFERENCE",
+      "source_dataset": "gold.banklab_v2_credit_facilities",
+      "source_field": "borrower_party_id",
+      "target_dataset": "silver.dim_counterparty",
+      "target_field": "party_id",
+      "business_definition": "Each curated lending facility references one borrower party, which may be a member of an observed corporate group.",
+      "semantic_role": "borrower_party_identifier",
+      "local_ontology_iri": "https://banklab.example/ontology/credit/hasBorrowerPartyIdentifier",
+      "mapping_status": "POC_VERIFIED_PHYSICAL_MAPPING",
+      "reference_kind": "EXTERNAL_REFERENCE",
+      "cardinality": "MANY_TO_ONE",
+      "fibo_mapping_status": "NO_VERIFIED_EQUIVALENCE",
+      "source_evidence": "Stable Stage 2 Gold ontology IRI and live Gold field identity"
+    }
+  ],
+  "graph_relationships": [
+    {
+      "id": "banklab-legacy-parent-v1",
+      "ledger": "bank/cib",
+      "relationship_kind": "PARENT_REFERENCE",
+      "local_ontology_iri": "https://banklab.example/ontology/credit/hasObservedParentPartyIdentifier",
+      "predicate": "party/parent",
+      "entity_id_predicate": "party/partyId",
+      "mapping_status": "POC_VERIFIED_PHYSICAL_MAPPING",
+      "business_definition": "Observed parent subject reference in the legacy graph; not certified effective-dated ownership.",
+      "fibo_mapping_status": "RELATED_ONLY_NOT_EQUIVALENT"
+    }
+  ],
+  "ontology_terms": [
+    {
+      "local_iri": "https://banklab.example/ontology/credit/hasObservedParentPartyIdentifier",
+      "semantic_role": "observed_parent_party_identifier",
+      "business_definition": "Observed parent party reference; may indicate synthetic group nesting, not certified corporate control.",
+      "ontology_source": "BANKLAB_LOCAL",
+      "fibo_mapping_status": "RELATED_ONLY_NOT_EQUIVALENT"
+    },
+    {
+      "local_iri": "https://banklab.example/ontology/credit/hasBorrowerPartyIdentifier",
+      "semantic_role": "borrower_party_identifier",
+      "business_definition": "Borrower party reference in facility-level lending records.",
+      "ontology_source": "BANKLAB_LOCAL",
+      "fibo_mapping_status": "NO_VERIFIED_EQUIVALENCE"
+    }
+  ]
+}

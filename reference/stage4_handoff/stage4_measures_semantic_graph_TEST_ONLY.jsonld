@@ -1,0 +1,273 @@
+{
+  "@context": {
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "banklab": "https://banklab.example/ontology/measures/",
+    "@vocab": "https://banklab.example/ontology/measures/"
+  },
+  "@graph": [
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/commitment_gbp",
+      "@type": {
+        "@id": "https://banklab.example/ontology/measures/GoldFieldReference"
+      },
+      "rdfs:label": "gold.banklab_v2_credit_facilities.commitment_gbp",
+      "rdfs:seeAlso": {
+        "@id": "https://banklab.example/ontology/credit/hasTranslatedCommitmentGBP"
+      },
+      "https://banklab.example/ontology/measures/stage2OntologyIRI": "https://banklab.example/ontology/credit/hasTranslatedCommitmentGBP",
+      "https://banklab.example/ontology/measures/goldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/measures/goldFieldId": "GOLD-ATTR-c98b6f32-e228-496c-b9fa-270310fd99f6"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/drawn_gbp",
+      "@type": {
+        "@id": "https://banklab.example/ontology/measures/GoldFieldReference"
+      },
+      "rdfs:label": "gold.banklab_v2_credit_facilities.drawn_gbp",
+      "rdfs:seeAlso": {
+        "@id": "https://banklab.example/ontology/credit/hasTranslatedDrawnPrincipalGBP"
+      },
+      "https://banklab.example/ontology/measures/stage2OntologyIRI": "https://banklab.example/ontology/credit/hasTranslatedDrawnPrincipalGBP",
+      "https://banklab.example/ontology/measures/goldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/measures/goldFieldId": "GOLD-ATTR-4933ebfb-afbe-4a2e-894c-052a955109a1"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/facility_id",
+      "@type": {
+        "@id": "https://banklab.example/ontology/measures/GoldFieldReference"
+      },
+      "rdfs:label": "gold.banklab_v2_credit_facilities.facility_id",
+      "rdfs:seeAlso": {
+        "@id": "https://banklab.example/ontology/credit/hasFacilityIdentifier"
+      },
+      "https://banklab.example/ontology/measures/stage2OntologyIRI": "https://banklab.example/ontology/credit/hasFacilityIdentifier",
+      "https://banklab.example/ontology/measures/goldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/measures/goldFieldId": "GOLD-ATTR-f06bcd42-0197-4132-b0e6-08a065194f0c"
+    },
+    {
+      "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/margin_bps",
+      "@type": {
+        "@id": "https://banklab.example/ontology/measures/GoldFieldReference"
+      },
+      "rdfs:label": "gold.banklab_v2_credit_facilities.margin_bps",
+      "rdfs:seeAlso": {
+        "@id": "https://banklab.example/ontology/credit/hasContractualMarginBasisPoints"
+      },
+      "https://banklab.example/ontology/measures/stage2OntologyIRI": "https://banklab.example/ontology/credit/hasContractualMarginBasisPoints",
+      "https://banklab.example/ontology/measures/goldAssetId": "GOLD-DS-f682cad7-748e-483d-9681-63bbeac2f283",
+      "https://banklab.example/ontology/measures/goldFieldId": "GOLD-ATTR-b3e4d8f0-54e0-41d9-b472-ab2366a49873"
+    },
+    {
+      "@id": "https://banklab.example/measure-definition/M01/v1",
+      "@type": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureDefinition"
+      },
+      "rdfs:label": "Committed Exposure GBP definition",
+      "rdfs:comment": "Sum of contractual committed facility amounts translated into GBP for the selected reporting population.",
+      "https://banklab.example/ontology/measures/usesGoldField": [
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/commitment_gbp"
+        }
+      ]
+    },
+    {
+      "@id": "https://banklab.example/measure-definition/M02/v1",
+      "@type": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureDefinition"
+      },
+      "rdfs:label": "Drawn Exposure GBP definition",
+      "rdfs:comment": "Sum of drawn facility principal translated into GBP for the selected reporting population.",
+      "https://banklab.example/ontology/measures/usesGoldField": [
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/drawn_gbp"
+        }
+      ]
+    },
+    {
+      "@id": "https://banklab.example/measure-definition/M03/v1",
+      "@type": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureDefinition"
+      },
+      "rdfs:label": "Undrawn Exposure GBP definition",
+      "rdfs:comment": "The difference between committed and drawn GBP exposure for the identical facility population, batch and reporting date.",
+      "https://banklab.example/ontology/measures/dependsOnMeasure": [
+        {
+          "@id": "https://banklab.example/measure-definition/M01/v1"
+        },
+        {
+          "@id": "https://banklab.example/measure-definition/M02/v1"
+        }
+      ]
+    },
+    {
+      "@id": "https://banklab.example/measure-definition/M04/v1",
+      "@type": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureDefinition"
+      },
+      "rdfs:label": "Facility Count definition",
+      "rdfs:comment": "Number of distinct validated facility identifiers in one selected reporting batch and snapshot.",
+      "https://banklab.example/ontology/measures/usesGoldField": [
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/facility_id"
+        }
+      ]
+    },
+    {
+      "@id": "https://banklab.example/measure-definition/M05/v1",
+      "@type": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureDefinition"
+      },
+      "rdfs:label": "Average Facility Margin definition",
+      "rdfs:comment": "Unweighted arithmetic mean of contractual margin basis points across facilities with a non-null margin in the selected reporting population.",
+      "https://banklab.example/ontology/measures/usesGoldField": [
+        {
+          "@id": "https://banklab.example/catalogue/gold/banklab_v2_credit_facilities/margin_bps"
+        }
+      ]
+    },
+    {
+      "@id": "https://banklab.example/measure/average-facility-margin",
+      "@type": {
+        "@id": "https://banklab.example/ontology/measures/AverageFacilityMargin"
+      },
+      "rdfs:label": "Average Facility Margin",
+      "https://banklab.example/ontology/measures/hasGovernedDefinition": {
+        "@id": "https://banklab.example/measure-definition/M05/v1"
+      }
+    },
+    {
+      "@id": "https://banklab.example/measure/committed-exposure-gbp",
+      "@type": {
+        "@id": "https://banklab.example/ontology/measures/CommittedExposure"
+      },
+      "rdfs:label": "Committed Exposure GBP",
+      "https://banklab.example/ontology/measures/hasGovernedDefinition": {
+        "@id": "https://banklab.example/measure-definition/M01/v1"
+      }
+    },
+    {
+      "@id": "https://banklab.example/measure/drawn-exposure-gbp",
+      "@type": {
+        "@id": "https://banklab.example/ontology/measures/DrawnExposure"
+      },
+      "rdfs:label": "Drawn Exposure GBP",
+      "https://banklab.example/ontology/measures/hasGovernedDefinition": {
+        "@id": "https://banklab.example/measure-definition/M02/v1"
+      }
+    },
+    {
+      "@id": "https://banklab.example/measure/facility-count",
+      "@type": {
+        "@id": "https://banklab.example/ontology/measures/FacilityCount"
+      },
+      "rdfs:label": "Facility Count",
+      "https://banklab.example/ontology/measures/hasGovernedDefinition": {
+        "@id": "https://banklab.example/measure-definition/M04/v1"
+      }
+    },
+    {
+      "@id": "https://banklab.example/measure/undrawn-exposure-gbp",
+      "@type": {
+        "@id": "https://banklab.example/ontology/measures/UndrawnExposure"
+      },
+      "rdfs:label": "Undrawn Exposure GBP",
+      "https://banklab.example/ontology/measures/hasGovernedDefinition": {
+        "@id": "https://banklab.example/measure-definition/M03/v1"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/AverageFacilityMargin",
+      "@type": "owl:Class",
+      "rdfs:label": "Average Facility Margin",
+      "rdfs:subClassOf": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureConcept"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/CommittedExposure",
+      "@type": "owl:Class",
+      "rdfs:label": "Committed Exposure GBP",
+      "rdfs:subClassOf": {
+        "@id": "https://banklab.example/ontology/measures/Exposure"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/DrawnExposure",
+      "@type": "owl:Class",
+      "rdfs:label": "Drawn Exposure GBP",
+      "rdfs:subClassOf": {
+        "@id": "https://banklab.example/ontology/measures/Exposure"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/Exposure",
+      "@type": "owl:Class",
+      "rdfs:label": "Exposure",
+      "rdfs:subClassOf": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureConcept"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/FacilityCount",
+      "@type": "owl:Class",
+      "rdfs:label": "Facility Count",
+      "rdfs:subClassOf": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureConcept"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/GoldFieldReference",
+      "@type": "owl:Class"
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/GovernedMeasureConcept",
+      "@type": "owl:Class",
+      "rdfs:label": "Governed Measure Concept"
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/GovernedMeasureDefinition",
+      "@type": "owl:Class"
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/UndrawnExposure",
+      "@type": "owl:Class",
+      "rdfs:label": "Undrawn Exposure GBP",
+      "rdfs:subClassOf": {
+        "@id": "https://banklab.example/ontology/measures/Exposure"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/dependsOnMeasure",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureDefinition"
+      },
+      "rdfs:range": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureDefinition"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/hasGovernedDefinition",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureConcept"
+      },
+      "rdfs:range": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureDefinition"
+      }
+    },
+    {
+      "@id": "https://banklab.example/ontology/measures/usesGoldField",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "https://banklab.example/ontology/measures/GovernedMeasureDefinition"
+      },
+      "rdfs:range": {
+        "@id": "https://banklab.example/ontology/measures/GoldFieldReference"
+      }
+    }
+  ]
+}

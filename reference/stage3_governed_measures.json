@@ -1,0 +1,147 @@
+{
+  "registry_id": "banklab-governed-measures-v1",
+  "ontology_namespace": "https://banklab.example/ontology/measures/",
+  "measure_namespace": "https://banklab.example/measure/",
+  "definition_namespace": "https://banklab.example/measure-definition/",
+  "version": "1.0.0",
+  "taxonomy": {
+    "root_class_iri": "https://banklab.example/ontology/measures/GovernedMeasureConcept",
+    "exposure_class_iri": "https://banklab.example/ontology/measures/Exposure",
+    "exposure_is_measure": false
+  },
+  "calculation_scope": {
+    "gold_dataset": "gold.banklab_v2_credit_facilities",
+    "reporting_grain": "One validated Gold facility record per batch, as-of date and facility_id",
+    "required_context": [
+      "batch_id",
+      "as_of_date"
+    ],
+    "duplicate_policy": "Reject duplicate facility_id within selected batch and date",
+    "null_policy": "Refuse missing required amounts; ignore null margins for margin average",
+    "financial_amount_precision": "2 decimal GBP units per Gold row",
+    "calculation_authority": "PostgreSQL Gold, via a read-only parameterised query; the ontology never executes arithmetic"
+  },
+  "measures": [
+    {
+      "measure_id": "M01",
+      "name": "Committed Exposure GBP",
+      "measure_iri": "https://banklab.example/measure/committed-exposure-gbp",
+      "concept_class_iri": "https://banklab.example/ontology/measures/CommittedExposure",
+      "parent_class_iri": "https://banklab.example/ontology/measures/Exposure",
+      "definition_iri": "https://banklab.example/measure-definition/M01/v1",
+      "business_definition": "Sum of contractual committed facility amounts translated into GBP for the selected reporting population.",
+      "unit": "GBP",
+      "precision": 2,
+      "formula_display": "SUM(commitment_gbp)",
+      "formula": {
+        "op": "SUM",
+        "field_iri": "https://banklab.example/ontology/credit/hasTranslatedCommitmentGBP"
+      },
+      "owner_role": "Credit Risk Data Owner",
+      "version": "1.0.0",
+      "effective_from": "2026-09-30",
+      "governance_status": "DESIGN_NOT_AUTHORISED_FOR_AGENT_EXECUTION"
+    },
+    {
+      "measure_id": "M02",
+      "name": "Drawn Exposure GBP",
+      "measure_iri": "https://banklab.example/measure/drawn-exposure-gbp",
+      "concept_class_iri": "https://banklab.example/ontology/measures/DrawnExposure",
+      "parent_class_iri": "https://banklab.example/ontology/measures/Exposure",
+      "definition_iri": "https://banklab.example/measure-definition/M02/v1",
+      "business_definition": "Sum of drawn facility principal translated into GBP for the selected reporting population.",
+      "unit": "GBP",
+      "precision": 2,
+      "formula_display": "SUM(drawn_gbp)",
+      "formula": {
+        "op": "SUM",
+        "field_iri": "https://banklab.example/ontology/credit/hasTranslatedDrawnPrincipalGBP"
+      },
+      "owner_role": "Credit Risk Data Owner",
+      "version": "1.0.0",
+      "effective_from": "2026-09-30",
+      "governance_status": "DESIGN_NOT_AUTHORISED_FOR_AGENT_EXECUTION"
+    },
+    {
+      "measure_id": "M03",
+      "name": "Undrawn Exposure GBP",
+      "measure_iri": "https://banklab.example/measure/undrawn-exposure-gbp",
+      "concept_class_iri": "https://banklab.example/ontology/measures/UndrawnExposure",
+      "parent_class_iri": "https://banklab.example/ontology/measures/Exposure",
+      "definition_iri": "https://banklab.example/measure-definition/M03/v1",
+      "business_definition": "The difference between committed and drawn GBP exposure for the identical facility population, batch and reporting date.",
+      "unit": "GBP",
+      "precision": 2,
+      "formula_display": "Committed Exposure GBP \u2212 Drawn Exposure GBP",
+      "formula": {
+        "op": "SUBTRACT",
+        "inputs": [
+          {
+            "measure_iri": "https://banklab.example/measure/committed-exposure-gbp"
+          },
+          {
+            "measure_iri": "https://banklab.example/measure/drawn-exposure-gbp"
+          }
+        ]
+      },
+      "owner_role": "Credit Risk Data Owner",
+      "version": "1.0.0",
+      "effective_from": "2026-09-30",
+      "governance_status": "DESIGN_NOT_AUTHORISED_FOR_AGENT_EXECUTION"
+    },
+    {
+      "measure_id": "M04",
+      "name": "Facility Count",
+      "measure_iri": "https://banklab.example/measure/facility-count",
+      "concept_class_iri": "https://banklab.example/ontology/measures/FacilityCount",
+      "parent_class_iri": "https://banklab.example/ontology/measures/GovernedMeasureConcept",
+      "definition_iri": "https://banklab.example/measure-definition/M04/v1",
+      "business_definition": "Number of distinct validated facility identifiers in one selected reporting batch and snapshot.",
+      "unit": "facilities",
+      "precision": 0,
+      "formula_display": "COUNT(DISTINCT facility_id)",
+      "formula": {
+        "op": "COUNT_DISTINCT",
+        "field_iri": "https://banklab.example/ontology/credit/hasFacilityIdentifier"
+      },
+      "owner_role": "Lending Data Owner",
+      "version": "1.0.0",
+      "effective_from": "2026-09-30",
+      "governance_status": "DESIGN_NOT_AUTHORISED_FOR_AGENT_EXECUTION",
+      "question_aliases": [
+        "number of credit facilities",
+        "number of facilities",
+        "how many credit facilities",
+        "how many facilities",
+        "credit facility count",
+        "count of credit facilities",
+        "count credit facilities"
+      ]
+    },
+    {
+      "measure_id": "M05",
+      "name": "Average Facility Margin",
+      "measure_iri": "https://banklab.example/measure/average-facility-margin",
+      "concept_class_iri": "https://banklab.example/ontology/measures/AverageFacilityMargin",
+      "parent_class_iri": "https://banklab.example/ontology/measures/GovernedMeasureConcept",
+      "definition_iri": "https://banklab.example/measure-definition/M05/v1",
+      "business_definition": "Unweighted arithmetic mean of contractual margin basis points across facilities with a non-null margin in the selected reporting population.",
+      "unit": "basis points",
+      "precision": 2,
+      "formula_display": "AVG(margin_bps), excluding NULL margins",
+      "formula": {
+        "op": "AVERAGE_NON_NULL",
+        "field_iri": "https://banklab.example/ontology/credit/hasContractualMarginBasisPoints"
+      },
+      "owner_role": "Lending Data Owner",
+      "version": "1.0.0",
+      "effective_from": "2026-09-30",
+      "governance_status": "DESIGN_NOT_AUTHORISED_FOR_AGENT_EXECUTION",
+      "question_aliases": [
+        "average margin",
+        "mean facility margin",
+        "average contractual margin"
+      ]
+    }
+  ]
+}

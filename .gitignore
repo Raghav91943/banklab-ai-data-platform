@@ -1,0 +1,40 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+**/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+**/id_rsa*
+
+# Local Python/Streamlit state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.streamlit/cache/
+
+# Local output, data and log files
+.DS_Store
+*.log
+logs/
+outputs/
+results/
+evaluation/runs.jsonl
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.backup
+*.zip
+*.tar.gz
+
+# Historical local backups
+*.before_v*
+*.backup_v*

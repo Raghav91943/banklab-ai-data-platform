@@ -1,0 +1,136 @@
+{
+  "version": "0.5.2",
+  "artifact_type": "STAGE4_ISOLATED_TEST_CANDIDATE",
+  "source_stage2_contract_id": "banklab-stage2-fibo-first-v3.1",
+  "source_stage3_registry_id": "banklab-governed-measures-v1",
+  "gold_fields": 22,
+  "measures": 5,
+  "exposure_subclasses": 3,
+  "stable_gold_ids_verified": true,
+  "fibo_pinned_release": "master_2026Q3",
+  "fibo_source_term_inventory": [
+    {
+      "name": "BorrowerIdentifier",
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/BorrowerIdentifier",
+      "type": "owl:Class",
+      "pinned_source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FBC/DebtAndEquities/Debt.rdf",
+      "evidence": "PartyRoleIdentifier subclass",
+      "restrictions": "identifies exactly 1 Borrower; isDefinedIn exactly 1 BorrowerIdentificationScheme"
+    },
+    {
+      "name": "CurrencyIdentifier",
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/CurrencyIdentifier",
+      "type": "owl:Class",
+      "pinned_source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/Accounting/CurrencyAmount.rdf",
+      "evidence": "CodeElement and Identifier subclasses",
+      "restrictions": "hasTag exactly 1 xsd:string; identifies some Currency"
+    },
+    {
+      "name": "hasLegalName",
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/hasLegalName",
+      "type": "owl:DatatypeProperty",
+      "pinned_source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/Relations/Relations.rdf",
+      "evidence": "subPropertyOf hasFormalName",
+      "restrictions": "No explicit global domain/range in inspected defining declaration"
+    },
+    {
+      "name": "hasAsOfDate",
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/FinancialDates/hasAsOfDate",
+      "type": "owl:ObjectProperty",
+      "pinned_source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/DatesAndTimes/FinancialDates.rdf",
+      "evidence": "subPropertyOf Commons hasDate",
+      "restrictions": "No explicit range in inspected defining declaration; imported Commons dependencies must be loaded"
+    },
+    {
+      "name": "hasAmount",
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasAmount",
+      "type": "owl:DatatypeProperty",
+      "pinned_source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/Accounting/CurrencyAmount.rdf",
+      "evidence": "subPropertyOf Commons hasNumericValue",
+      "restrictions": "rdfs:range xsd:decimal; no explicit domain in inspected declaration"
+    },
+    {
+      "name": "hasRateValue",
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasRateValue",
+      "type": "owl:DatatypeProperty",
+      "pinned_source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/Accounting/CurrencyAmount.rdf",
+      "evidence": "subPropertyOf Commons hasNumericValue",
+      "restrictions": "rdfs:range xsd:decimal; no explicit domain in inspected declaration"
+    },
+    {
+      "name": "hasCount",
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/FinancialDates/hasCount",
+      "type": "owl:DatatypeProperty",
+      "pinned_source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/DatesAndTimes/FinancialDates.rdf",
+      "evidence": "No direct global domain in inspected declaration",
+      "restrictions": "rdfs:range xsd:positiveInteger; RegularSchedule class also restricts use to one positive integer"
+    },
+    {
+      "name": "ExchangeRate",
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/ExchangeRate",
+      "type": "owl:Class",
+      "pinned_source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/Accounting/CurrencyAmount.rdf",
+      "evidence": "subClassOf Commons Ratio",
+      "restrictions": "exactly one hasBaseCurrency Currency, hasDealtCurrency Currency and hasRateValue decimal"
+    },
+    {
+      "name": "hasCurrency",
+      "iri": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasCurrency",
+      "type": "owl:ObjectProperty",
+      "pinned_source_url": "https://github.com/edmcouncil/fibo/blob/master_2026Q3/FND/Accounting/CurrencyAmount.rdf",
+      "evidence": "subPropertyOf Commons hasMeasurementUnit",
+      "restrictions": "rdfs:range Currency; no explicit domain in inspected defining declaration"
+    }
+  ],
+  "fibo_selective_source_extracted": true,
+  "fibo_import_closure_verified": false,
+  "fibo_source_manifest": {
+    "pinned_release": "master_2026Q3",
+    "source_modules": [
+      {
+        "relative_path": "FND/Accounting/CurrencyAmount.rdf",
+        "sha256": "be01e537ca214a7f1fda1a4f8aeb23b854a002de547dbbc4b109b28e3e8c03d4",
+        "triple_count": 321,
+        "release_expected": "master_2026Q3"
+      },
+      {
+        "relative_path": "FND/Relations/Relations.rdf",
+        "sha256": "e34a47bbf8c3d64aa2f747c14fd1f8871175eaea4a2720d1a347fb60837eaace",
+        "triple_count": 162,
+        "release_expected": "master_2026Q3"
+      },
+      {
+        "relative_path": "FND/DatesAndTimes/FinancialDates.rdf",
+        "sha256": "9a7ad36032eca33df0c49cd592b344abd5b8f3660a69a51f24899cebfcca0531",
+        "triple_count": 401,
+        "release_expected": "master_2026Q3"
+      },
+      {
+        "relative_path": "FBC/DebtAndEquities/Debt.rdf",
+        "sha256": "c9a2bce7d7ddc74d62ea9f1034f588ca188ced316836e329ff56793406013b53",
+        "triple_count": 1029,
+        "release_expected": "master_2026Q3"
+      }
+    ],
+    "selected_term_count": 9,
+    "extracted_triples": 80,
+    "import_closure_verified": false,
+    "note": "Term-level subset only: inherited FIBO/OMG Commons imports are not included."
+  },
+  "files_sha256": {
+    "stage4_banklab_tbox_TEST_ONLY.jsonld": "0cf19e20b8a888e55256701f15b5df2c2449521dda7aa0f238b57489bc86aef8",
+    "stage4_metadata_and_measures_TEST_ONLY.jsonld": "046a2d40b8fc8ecd7f3b6e918440a848923fe89fd0cffcc558ca924b49bab241",
+    "stage4_abox_fixture_TEST_ONLY.jsonld": "e3a9f6aeeaaca1693a4bd265edf708d84f7c6abee828834671d5cf37d69bd1a4",
+    "stage4_fibo_selective_TEST_ONLY.jsonld": "ea784ae10411a67c074263e1c36bfb94ed54402dc4edd60390be8417eadd1d29"
+  },
+  "fluree_loaded": false,
+  "postgres_modified": false,
+  "agent_execution_authorized": false,
+  "not_included": [
+    "Unverified corporate-group ownership",
+    "Gold financial values",
+    "Unapproved candidate subPropertyOf axioms",
+    "Rejected or withheld OWL axioms",
+    "Executable query approvals"
+  ]
+}
